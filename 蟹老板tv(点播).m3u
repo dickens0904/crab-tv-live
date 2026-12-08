@@ -1,345 +1,367 @@
 #EXTM3U x-tvg-url="https://iptv.yang-1989.xyz/epg.xml.gz" x-name="蟹老板tv(点播)"
 #EXTINF:-1 tvg-name="家庭关系证明书" tvg-logo="https://www.mdzypic.com/upload/vod/20260707-1/9641fc9a5d1c10d3c8a7919a3374e755.webp" x-year="2026" x-rating="10.0" group-title="魔都资源网",家庭关系证明书 (2026)
 https://play.modujx17.com/20260707/EwDoEjpP/index.m3u8
-#EXTINF:-1 tvg-name="Running Man" tvg-logo="https://www.mdzypic.com/upload/vod/20240714-1/8deadc4b8825291c90dcca00af515af8.jpg" x-year="2010" x-rating="9.6" group-title="魔都资源网",Running Man (2010)
-https://play.modujx13.com/20240714/w8DA8PTk/index.m3u8
-#EXTINF:-1 tvg-name="两天一夜第四季" tvg-logo="https://www.mdzypic.com/upload/vod/20240625-1/bae435e51ff3b53d3dfd5619c3ec7273.jpg" x-year="2019" x-rating="9.1" group-title="魔都资源网",两天一夜第四季 (2019)
-https://play.modujx12.com/20240623/QyGc6O9Y/index.m3u8
-#EXTINF:-1 tvg-name="吞噬星空" tvg-logo="https://www.imgzy360.com:7788/upload/vod/20240526-1/0dd3145452e0b5f77eefb614a6d6c20d.jpg" x-year="2020" x-rating="9.0" group-title="360资源站",吞噬星空 (2020)
-https://vod2.maowushi.com/20240526/sFE6a6Wk/index.m3u8
-#EXTINF:-1 tvg-name="我家的熊孩子" tvg-logo="https://www.mdzypic.com/upload/vod/20240628-1/3ad60b52891573586b80471359fd5ec2.jpg" x-year="2016" x-rating="8.6" group-title="魔都资源网",我家的熊孩子 (2016)
-https://play.modujx12.com/20240627/ua0dDxif/index.m3u8
-#EXTINF:-1 tvg-name="物理化学" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/36e5c4490c5017bcbf69bc0b712d153cb86d7aca76060c5486f7eda99004ee6f.jpg" x-year="未知" x-rating="8.3" group-title="juliang",物理化学
-https://jimaoys94.com/public/playback/c4c4f91bcd1425df5d20fc027c10696b/smart.m3u8
-#EXTINF:-1 tvg-name="全知干预视角" tvg-logo="https://www.mdzypic.com/upload/vod/20240627-1/22f5683d6394fedb80ccfd934c05ebcb.jpg" x-year="2017" x-rating="8.1" group-title="魔都资源网",全知干预视角 (2017)
-https://play.modujx12.com/20240627/QkTTOYQU/index.m3u8
-#EXTINF:-1 tvg-name="隧道" tvg-logo="https://img.guangsuimage.com/cover/1672d853dd4483a1080e4b44fc84cb0a.jpg" x-year="2017" x-rating="8.1" group-title="guangsucom",隧道 (2017)
-https://v.gsuus.com/play/Qe1GEvGb/index.m3u8
+#EXTINF:-1 tvg-name="逆天至尊" tvg-logo="https://image.jinyingimage.com/cover/bc44b9e1df4dfc8cbf8a5f08f4ac01a8.jpg" x-year="2021" x-rating="9.0" group-title="💖分享金鹰",逆天至尊 (2021)
+https://hd.kuktxu.com/play/neg5VG6b/index.m3u8
+#EXTINF:-1 tvg-name="综艺玩很大" tvg-logo="https://www.mdzypic.com/upload/vod/20240630-1/39b42caca340feb8eeaf388357ebdac1.jpg" x-year="2014" x-rating="8.7" group-title="魔都资源网",综艺玩很大 (2014)
+https://play.modujx12.com/20240630/rmkkkodc/index.m3u8
+#EXTINF:-1 tvg-name="综艺玩很大" tvg-logo="https://www.imgzy360.com:7788/upload/vod/20250629-1/b4a567e4762bd06ec083470e3d76618c.jpg" x-year="2024" x-rating="8.7" group-title="360资源站",综艺玩很大 (2024)
+https://vod1.maowushi.com/20250627/86df8vnX/index.m3u8
+#EXTINF:-1 tvg-name="食尚玩家" tvg-logo="https://www.mdzypic.com/upload/vod/20240614-1/58ac2bed4305c6a757860bec6affe6fc.jpg" x-year="2007" x-rating="8.0" group-title="魔都资源网",食尚玩家 (2007)
+https://play.modujx12.com/20240628/rF5d5rC2/index.m3u8
+#EXTINF:-1 tvg-name="11点热吵店" tvg-logo="https://www.mdzypic.com/upload/vod/20240614-1/be071926638e63f1e703b05f97bb595c.jpg" x-year="2020" x-rating="7.6" group-title="魔都资源网",11点热吵店 (2020)
+https://play.modujx12.com/20240626/Xwte3ASr/index.m3u8
+#EXTINF:-1 tvg-name="11点热吵店" tvg-logo="https://www.imgzy360.com:7788/upload/vod/20250627-1/1fc06cd1534ecac7363024935febeef7.jpg" x-year="2025" x-rating="7.6" group-title="360资源站",11点热吵店 (2025)
+https://vod1.maowushi.com/20250623/Ba2H2yhV/index.m3u8
 #EXTINF:-1 tvg-name="小姐不熙娣" tvg-logo="https://www.mdzypic.com/upload/vod/20240614-1/862f492e7ceaa63a8e6d9017501d0400.jpg" x-year="2022" x-rating="7.6" group-title="魔都资源网",小姐不熙娣 (2022)
 https://play.modujx12.com/20240626/lXX4HNeg/index.m3u8
 #EXTINF:-1 tvg-name="小姐不熙娣" tvg-logo="https://www.imgzy360.com:7788/upload/vod/20250627-1/4e44bd3b320645fb308de3d99471e7e4.jpg" x-year="2025" x-rating="7.6" group-title="360资源站",小姐不熙娣 (2025)
 https://vod1.maowushi.com/20250616/L47G2Tyh/index.m3u8
+#EXTINF:-1 tvg-name="型男大主厨" tvg-logo="https://www.mdzypic.com/upload/vod/20240614-1/e175c92fb3d060545a103c3ca40a3a79.jpg" x-year="2006" x-rating="7.5" group-title="魔都资源网",型男大主厨 (2006)
+https://play.modujx12.com/20240629/dNjaNDz9/index.m3u8
+#EXTINF:-1 tvg-name="型男大主厨" tvg-logo="https://www.imgzy360.com:7788/upload/vod/20250627-1/724445c359698933007771b2074dcc25.jpg" x-year="2025" x-rating="7.5" group-title="360资源站",型男大主厨 (2025)
+https://vod1.maowushi.com/20250625/YKyMGKCh/index.m3u8
 #EXTINF:-1 tvg-name="无上神帝" tvg-logo="https://image.huyajs.com/cover/03af2dab7923447ee070be156ac70bc7.jpg" x-year="2020" x-rating="7.0" group-title="🐯虎口拔牙",无上神帝 (2020)
 https://1080p.huyall.com/play/7axQZZlb/index.m3u8
-#EXTINF:-1 tvg-name="牢笼之网" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/d228dbc1ea64f815db7d9ff36decfa8a841340cf09204b01446f0e5fd80deb1f.jpg" x-year="2025" x-rating="6.6" group-title="juliang",牢笼之网 (2025)
-https://jimaoys96.com/public/playback/fb69bbe79473d83db257abf3c6459185/smart.m3u8
-#EXTINF:-1 tvg-name="PSYREN -决战游戏-" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/a209ffd2571180d294a4e76db710b1bcecefa0bb49f519374f3b7f71e42a70af.jpg" x-year="2026" x-rating="5.6" group-title="juliang",PSYREN -决战游戏- (2026)
-https://jimaoys92.com/public/playback/7e41182466a3f12df1f410f4b1ff7a12/smart.m3u8
-#EXTINF:-1 tvg-name="Der Minister" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/a24b3dcfc5c17e6239d1cfa9583813f398dad2a985ba28e4ef604beb89ea761c.jpg" x-year="2013" x-rating="5.2" group-title="juliang",Der Minister (2013)
-https://jimaoys96.com/public/playback/f0a80852aa207f9c9473a5c262ff27b9/smart.m3u8
-#EXTINF:-1 tvg-name="综艺大集合" tvg-logo="https://www.imgzy360.com:7788/upload/vod/20250629-1/ad586a15b98096d170e6f6b4c3af42fb.jpg" x-year="2024" x-rating="4.3" group-title="360资源站",综艺大集合 (2024)
-https://vod1.maowushi.com/20250627/CHSZsluH/index.m3u8
+#EXTINF:-1 tvg-name="女人我最大" tvg-logo="https://www.mdzypic.com/upload/vod/20240614-1/7fb4457b0f7b3d55d7f88f111bef5dd2.jpg" x-year="2011" x-rating="6.5" group-title="魔都资源网",女人我最大 (2011)
+https://play.modujx12.com/20240626/IuAkyweL/index.m3u8
+#EXTINF:-1 tvg-name="女人我最大" tvg-logo="https://www.imgzy360.com:7788/upload/vod/20250627-1/2f9b5ff9ff16cde3d4fa7902e7f19f31.jpg" x-year="2025" x-rating="6.5" group-title="360资源站",女人我最大 (2025)
+https://vod1.maowushi.com/20250625/YpgANNYt/index.m3u8
+#EXTINF:-1 tvg-name="武神主宰" tvg-logo="https://www.mdzypic.com/upload/vod/20240621-1/2bbb7a2a077b7157d49fc38b6cb74add.jpg" x-year="2020" x-rating="5.8" group-title="魔都资源网",武神主宰 (2020)
+https://play.modujx12.com/20240620/u97LfJWz/index.m3u8
+#EXTINF:-1 tvg-name="武神主宰" tvg-logo="https://www.imgzy360.com:7788/upload/vod/20240930-1/f73dc0a342f08926f1c3f5b97f9d4ba1.jpg" x-year="2024" x-rating="5.8" group-title="360资源站",武神主宰 (2024)
+https://vod2.maowushi.com/20240930/HCh4rLa0/index.m3u8
+#EXTINF:-1 tvg-name="豆腐妈妈" tvg-logo="https://www.imgzy360.com:7788/upload/vod/20260117-1/26a41dc3cb6841472512321e73963474.webp" x-year="2025" x-rating="4.7" group-title="360资源站",豆腐妈妈 (2025)
+https://vod1.maowushi.com/20260117/7s1rudwH/index.m3u8
+#EXTINF:-1 tvg-name="无上神帝" tvg-logo="https://www.imgzy360.com:7788/upload/vod/20241209-1/f1e43893bb3b932ec69ff854c4f4beca.jpg" x-year="2023" x-rating="4.3" group-title="360资源站",无上神帝 (2023)
+https://vod2.maowushi.com/20241208/Wzmelg9W/index.m3u8
 #EXTINF:-1 tvg-name="宝岛西米乐" tvg-logo="https://www.mdzypic.com/upload/vod/20260118-1/5a83fdd604f84f8361259037f3108cc4.webp" x-year="2025" x-rating="3.7" group-title="魔都资源网",宝岛西米乐 (2025)
 https://play.modujx11.com/20260117/bzygaVTs/index.m3u8
-#EXTINF:-1 tvg-name="饥饿游戏" tvg-logo="https://www.imgzy360.com:7788/upload/vod/20250629-1/f35b730fcd8319279107cbf5e4b4c630.jpg" x-year="2024-2025" x-rating="3.6" group-title="360资源站",饥饿游戏 (2024-2025)
-https://vod1.maowushi.com/20250627/lj91kzTh/index.m3u8
-#EXTINF:-1 tvg-name="综艺大集合" tvg-logo="https://www.mdzypic.com/upload/vod/20240630-1/49ec999f52d0c8c0693361ae4bfd1027.jpg" x-year="2001" x-rating="1.1" group-title="魔都资源网",综艺大集合 (2001)
-https://play.modujx12.com/20240630/bpIjuv28/index.m3u8
-#EXTINF:-1 tvg-name="饥饿游戏" tvg-logo="https://www.mdzypic.com/upload/vod/20240624-1/acfd5be3100df22aaf49d703de794e03.jpg" x-year="2016" x-rating="1.0" group-title="魔都资源网",饥饿游戏 (2016)
-https://play.modujx12.com/20240623/dQLHXZK3/index.m3u8
-#EXTINF:-1 tvg-name="鬼屋欢乐送美版第四季" tvg-logo="https://www.imgzy360.com:7788/upload/vod/20250508-1/01d62e6f58b0c3b3c6d17cc13c431b4b.jpg" x-year="2024" x-rating="1.0" group-title="360资源站",鬼屋欢乐送美版第四季 (2024)
-https://vod1.maowushi.com/20250508/4bZIZAFX/index.m3u8
-#EXTINF:-1 tvg-name="12月07日 26-27赛季NBA常规赛 太阳VS火箭" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/d19faacb5df30dc428c24555ad38f46cf200cf86ccfea714a379b067a7de9cc8.png" x-year="2026" x-rating="0.0" group-title="juliang",12月07日 26-27赛季NBA常规赛 太阳VS火箭 (2026)
-https://jimaoys86.com/public/playback/38c237c191d84eaa2922e830022aa53c/smart.m3u8
-#EXTINF:-1 tvg-name="12月07日 26-27赛季NBA常规赛 雄鹿VS爵士" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/d19faacb5df30dc428c24555ad38f46cf200cf86ccfea714a379b067a7de9cc8.png" x-year="2026" x-rating="0.0" group-title="juliang",12月07日 26-27赛季NBA常规赛 雄鹿VS爵士 (2026)
-https://jimaoys86.com/public/playback/553f70f8007d8834c5858f4ff5fc4050/smart.m3u8
-#EXTINF:-1 tvg-name="12月07日 26-27赛季NBA常规赛 魔术VS骑士" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/d19faacb5df30dc428c24555ad38f46cf200cf86ccfea714a379b067a7de9cc8.png" x-year="2026" x-rating="0.0" group-title="juliang",12月07日 26-27赛季NBA常规赛 魔术VS骑士 (2026)
-https://jimaoys86.com/public/playback/2ca79f39e793d9c7fd0b9c7088227aeb/smart.m3u8
-#EXTINF:-1 tvg-name="12月6日 26-27赛季德甲第12轮 沙尔克04VS多特蒙德" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/76826f264d4d691dcaccbef801cdaef141b20fee52973e9fbc0985b3ecbca5f1.jpg" x-year="2026" x-rating="0.0" group-title="juliang",12月6日 26-27赛季德甲第12轮 沙尔克04VS多特蒙德 (2026)
-https://jimaoys86.com/public/playback/e1d61749a473c44134609d79c58eb70c/smart.m3u8
-#EXTINF:-1 tvg-name="12月6日 26-27赛季意甲第14轮 拉齐奥VS亚特兰大" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/76826f264d4d691dcaccbef801cdaef141b20fee52973e9fbc0985b3ecbca5f1.jpg" x-year="2026" x-rating="0.0" group-title="juliang",12月6日 26-27赛季意甲第14轮 拉齐奥VS亚特兰大 (2026)
-https://jimaoys86.com/public/playback/1478760aa0c96a89418cae92cdca04ec/smart.m3u8
-#EXTINF:-1 tvg-name="12月6日 26-27赛季意甲第14轮 热那亚VS都灵" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/76826f264d4d691dcaccbef801cdaef141b20fee52973e9fbc0985b3ecbca5f1.jpg" x-year="2026" x-rating="0.0" group-title="juliang",12月6日 26-27赛季意甲第14轮 热那亚VS都灵 (2026)
-https://jimaoys86.com/public/playback/4193b1a62a25866f9569be9b9c815a1d/smart.m3u8
-#EXTINF:-1 tvg-name="12月6日 26-27赛季法甲第13轮 特鲁瓦VS里昂" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/76826f264d4d691dcaccbef801cdaef141b20fee52973e9fbc0985b3ecbca5f1.jpg" x-year="2026" x-rating="0.0" group-title="juliang",12月6日 26-27赛季法甲第13轮 特鲁瓦VS里昂 (2026)
-https://jimaoys86.com/public/playback/79d618e53a1084ff2e117e3a3c45a4e6/smart.m3u8
-#EXTINF:-1 tvg-name="12月6日 26-27赛季英超第14轮 埃弗顿VS富勒姆" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/76826f264d4d691dcaccbef801cdaef141b20fee52973e9fbc0985b3ecbca5f1.jpg" x-year="2026" x-rating="0.0" group-title="juliang",12月6日 26-27赛季英超第14轮 埃弗顿VS富勒姆 (2026)
-https://jimaoys86.com/public/playback/faacded121f0f6ad74fbd2be588f62c6/smart.m3u8
-#EXTINF:-1 tvg-name="12月6日 26-27赛季英超第14轮 纽卡斯尔联VS桑德兰" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/76826f264d4d691dcaccbef801cdaef141b20fee52973e9fbc0985b3ecbca5f1.jpg" x-year="2026" x-rating="0.0" group-title="juliang",12月6日 26-27赛季英超第14轮 纽卡斯尔联VS桑德兰 (2026)
-https://jimaoys86.com/public/playback/423cedf7817ddef2c33167ea0c97cfce/smart.m3u8
-#EXTINF:-1 tvg-name="12月6日 26-27赛季西甲第15轮 奥萨苏纳VS埃尔切" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/76826f264d4d691dcaccbef801cdaef141b20fee52973e9fbc0985b3ecbca5f1.jpg" x-year="2026" x-rating="0.0" group-title="juliang",12月6日 26-27赛季西甲第15轮 奥萨苏纳VS埃尔切 (2026)
-https://jimaoys86.com/public/playback/9fd0f50362f4f7e8d334c1b43f6324b4/smart.m3u8
-#EXTINF:-1 tvg-name="12月7日 26-27赛季德甲第12轮 埃尔沃斯贝格VS斯图加特" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/76826f264d4d691dcaccbef801cdaef141b20fee52973e9fbc0985b3ecbca5f1.jpg" x-year="2026" x-rating="0.0" group-title="juliang",12月7日 26-27赛季德甲第12轮 埃尔沃斯贝格VS斯图加特 (2026)
-https://jimaoys86.com/public/playback/5c96db4f49498fde37dbb85624d1a474/smart.m3u8
-#EXTINF:-1 tvg-name="12月7日 26-27赛季意甲第14轮 AC米兰VS帕尔马" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/76826f264d4d691dcaccbef801cdaef141b20fee52973e9fbc0985b3ecbca5f1.jpg" x-year="2026" x-rating="0.0" group-title="juliang",12月7日 26-27赛季意甲第14轮 AC米兰VS帕尔马 (2026)
-https://jimaoys86.com/public/playback/1b2ee147d7a59665b89ed4dc93e75aa8/smart.m3u8
-#EXTINF:-1 tvg-name="12月7日 26-27赛季意甲第14轮 尤文图斯VS乌迪内斯" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/76826f264d4d691dcaccbef801cdaef141b20fee52973e9fbc0985b3ecbca5f1.jpg" x-year="2026" x-rating="0.0" group-title="juliang",12月7日 26-27赛季意甲第14轮 尤文图斯VS乌迪内斯 (2026)
-https://jimaoys86.com/public/playback/939c387bdeea3daddbaf8b0f42ca259d/smart.m3u8
-#EXTINF:-1 tvg-name="12月7日 26-27赛季法甲第13轮 雷恩VS布雷斯特" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/76826f264d4d691dcaccbef801cdaef141b20fee52973e9fbc0985b3ecbca5f1.jpg" x-year="2026" x-rating="0.0" group-title="juliang",12月7日 26-27赛季法甲第13轮 雷恩VS布雷斯特 (2026)
-https://jimaoys86.com/public/playback/74177940dec27c958672f416f0e16a65/smart.m3u8
-#EXTINF:-1 tvg-name="12月7日 26-27赛季法甲第13轮 马赛VS尼斯" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/76826f264d4d691dcaccbef801cdaef141b20fee52973e9fbc0985b3ecbca5f1.jpg" x-year="2026" x-rating="0.0" group-title="juliang",12月7日 26-27赛季法甲第13轮 马赛VS尼斯 (2026)
-https://jimaoys86.com/public/playback/f1480551f9cf0444250a6c3d584dd5f1/smart.m3u8
-#EXTINF:-1 tvg-name="12月7日 26-27赛季英超第14轮 托特纳姆热刺VS阿森纳" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/76826f264d4d691dcaccbef801cdaef141b20fee52973e9fbc0985b3ecbca5f1.jpg" x-year="2026" x-rating="0.0" group-title="juliang",12月7日 26-27赛季英超第14轮 托特纳姆热刺VS阿森纳 (2026)
-https://jimaoys86.com/public/playback/8b834819c4a6b28421d9c3e32161c0d1/smart.m3u8
-#EXTINF:-1 tvg-name="12月7日 26-27赛季西甲第15轮 赫塔菲VS瓦伦西亚" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/76826f264d4d691dcaccbef801cdaef141b20fee52973e9fbc0985b3ecbca5f1.jpg" x-year="2026" x-rating="0.0" group-title="juliang",12月7日 26-27赛季西甲第15轮 赫塔菲VS瓦伦西亚 (2026)
-https://jimaoys86.com/public/playback/312d541078131479f3bea3d5e91dfc08/smart.m3u8
-#EXTINF:-1 tvg-name="12月7日 26-27赛季西甲第15轮 马德里竞技VS皇家贝蒂斯" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/76826f264d4d691dcaccbef801cdaef141b20fee52973e9fbc0985b3ecbca5f1.jpg" x-year="2026" x-rating="0.0" group-title="juliang",12月7日 26-27赛季西甲第15轮 马德里竞技VS皇家贝蒂斯 (2026)
-https://jimaoys86.com/public/playback/855951f7d06a4cdf1666aecf05cf7b6e/smart.m3u8
-#EXTINF:-1 tvg-name="This is 炫茂路" tvg-logo="https://www.mdzypic.com/upload/vod/20260921-1/ee0ac8061dd4cdc6c43f2c38f1090c08.jpg" x-year="2026" x-rating="0.0" group-title="魔都资源网",This is 炫茂路 (2026)
-https://play.modujx17.com/20260921/oAZqYpEc/index.m3u8
-#EXTINF:-1 tvg-name="der minister" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261208-1/7487ee5b39cfde623997e13555c92c58.jpg" x-year="2013" x-rating="0.0" group-title="牛牛资源网",der minister (2013)
-https://v15.gghijk.com/yyv15/202612/07/0CqX1EeU7Z27/video/index.m3u8
-#EXTINF:-1 tvg-name="一师亦友2026" tvg-logo="https://tu.iqiyizyimg.com/upload/vod/20260512-1/cf3dc6c64646ea538072e21aceee69d3.jpg" x-year="2026" x-rating="0.0" group-title="爱奇艺资源站",一师亦友2026 (2026)
-https://play.ly166.com:65/videos/20260512/6a0298de80eee9b955bb7a7e/194dg2/index.m3u8
-#EXTINF:-1 tvg-name="一斩苍穹" tvg-logo="https://img.bdzyimg1.com/upload/vod/20261207-1/2bcf854dd2001d3d9eac279eed74cb4a.jpg" x-year="2026" x-rating="0.0" group-title="百度资源",一斩苍穹 (2026)
-https://b3.bdzybf22.com/videos/202607/28/6a68268a13f8cfc0dd06a325/61a419/index.m3u8
-#EXTINF:-1 tvg-name="一种浪潮" tvg-logo="https://img.ukuapi88.com/upload/vod/20261207-1/df292fec471ef598ade3bce972abc86b.jpg" x-year="2025" x-rating="0.0" group-title="U酷",一种浪潮 (2025)
-https://ukzyvod3.ukubf5.com/share/O9V6oXLVR9
-#EXTINF:-1 tvg-name="七零享福：拒白月光不做冤大头第三季" tvg-logo="https://img.ukuapi88.com/upload/vod/20261207-1/528e4fa76f377a04ec9a929ac0eac4ac.jpg" x-year="2026" x-rating="0.0" group-title="U酷",七零享福：拒白月光不做冤大头第三季 (2026)
-https://ukzyvod3.ukubf5.com/share/90RY77Cepr
-#EXTINF:-1 tvg-name="上辈子活得憋屈，这辈子挑个帅滴" tvg-logo="https://img.ukuapi88.com/upload/vod/20261207-1/20e27eac182614615e391437fb7266ec.jpg" x-year="2026" x-rating="0.0" group-title="U酷",上辈子活得憋屈，这辈子挑个帅滴 (2026)
-https://ukzyvod3.ukubf5.com/share/fwMJr3dHYQ
-#EXTINF:-1 tvg-name="专属攻心之极限拉扯" tvg-logo="https://www.mdzypic.com/upload/vod/20261207-1/bdcb3af28795fbcbb4b5a326024abda0.jpg" x-year="2026" x-rating="0.0" group-title="魔都资源网",专属攻心之极限拉扯 (2026)
-https://play.modujx17.com/20261206/eXnlssMU/index.m3u8
-#EXTINF:-1 tvg-name="书中悲情女配，打拼事业不恋旧情" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/9c4bd5817d1f483ba7afbb84d014f464b3714734e846c04cd71e4af1c2e367a3.jpg" x-year="2026" x-rating="0.0" group-title="juliang",书中悲情女配，打拼事业不恋旧情 (2026)
-https://jimaoys88.com/public/playback/c1021420fb4bbf4919ecfac779f565a4/smart.m3u8
-#EXTINF:-1 tvg-name="予你长风共晚星" tvg-logo="https://img.ukuapi88.com/upload/vod/20261207-1/9893301bef46d824ceb328fa05560230.jpg" x-year="2026" x-rating="0.0" group-title="U酷",予你长风共晚星 (2026)
-https://ukzyvod3.ukubf5.com/share/CE5qzV8eYb
-#EXTINF:-1 tvg-name="人气美食" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261208-1/077e5adfc4cc2e71c6bbbc036230dab2.jpg" x-year="2007" x-rating="0.0" group-title="牛牛资源网",人气美食 (2007)
+#EXTINF:-1 tvg-name="全民星攻略2025" tvg-logo="https://www.imgzy360.com:7788/upload/vod/20250627-1/f0e504dc550829728e63abfcdadfd2e9.jpg" x-year="2025" x-rating="2.8" group-title="360资源站",全民星攻略2025 (2025)
+https://vod1.maowushi.com/20250625/6Z88jmIL/index.m3u8
+#EXTINF:-1 tvg-name="全民星攻略" tvg-logo="https://www.mdzypic.com/upload/vod/20240614-1/4f527a9700ef40cc0d7c3ffb56386eb6.jpg" x-year="2020" x-rating="1.2" group-title="魔都资源网",全民星攻略 (2020)
+https://play.modujx12.com/20240628/nLDzLxxv/index.m3u8
+#EXTINF:-1 tvg-name="520惊魂：消失的闺蜜" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/24d74f917d7eda381b10f5d6bb1b1271d74e9b45d36a6a97e8373d8d48e2b4c8.jpg" x-year="2026" x-rating="0.0" group-title="juliang",520惊魂：消失的闺蜜 (2026)
+https://jimaoys88.com/public/playback/8b7a0964ddf8026049d66724f203767d/smart.m3u8
+#EXTINF:-1 tvg-name="80贪财贪色的媳妇是末世来的" tvg-logo="https://img.ukuapi88.com/upload/vod/20261208-1/52bb7c6a5cb857a277edb8019fda373f.jpg" x-year="2026" x-rating="0.0" group-title="U酷",80贪财贪色的媳妇是末世来的 (2026)
+https://ukzyvod3.ukubf5.com/share/g36SVysAax
+#EXTINF:-1 tvg-name="​一念永恒完结季​" tvg-logo="https://www.mdzypic.com/upload/vod/20260722-1/86524c786050d48fc611ab75ab8b61de.webp" x-year="2026" x-rating="0.0" group-title="魔都资源网",​一念永恒完结季​ (2026)
+https://play.modujx17.com/20260722/mSvjvsmV/index.m3u8
+#EXTINF:-1 tvg-name="一拳倾心" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261208-1/e5f50f52b286a3cb4d7292e9b6d4bc37.jpg" x-year="2026" x-rating="0.0" group-title="牛牛资源网",一拳倾心 (2026)
+https://v15.gghijk.com/yyv15/202612/08/FustnWb0VM27/video/index.m3u8
+#EXTINF:-1 tvg-name="一种浪潮" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261209-1/5bead3cc359d8d817c129cb3a5fe78d8.jpg" x-year="2025" x-rating="0.0" group-title="牛牛资源网",一种浪潮 (2025)
+https://v15.gghijk.com/yyv15/202612/08/FCmY83qFQr19/video/index.m3u8
+#EXTINF:-1 tvg-name="七零小媳妇，婆家撑腰步步高" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261209-1/4a75ff2d876b908d27ffeb5587683f6d.jpg" x-year="2026" x-rating="0.0" group-title="牛牛资源网",七零小媳妇，婆家撑腰步步高 (2026)
+https://v15.gghijk.com/yyv15/202612/08/qqJLGF1tWf19/video/index.m3u8
+#EXTINF:-1 tvg-name="万界独尊" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/2d97e9cb251947aac5aa1004f36a7d3f301f43588e6add72b6343c423f213375.jpg" x-year="2024" x-rating="0.0" group-title="juliang",万界独尊 (2024)
+https://jimaoys92.com/public/playback/a808ffed899677702340e4ebcdfcf735/smart.m3u8
+#EXTINF:-1 tvg-name="三岁小奶团，全家开心果第二季" tvg-logo="https://img.ukuapi88.com/upload/vod/20261208-1/3cce4f439248f5e276f806a852ed846a.jpg" x-year="未知" x-rating="0.0" group-title="U酷",三岁小奶团，全家开心果第二季
+https://ukzyvod3.ukubf5.com/share/1tfQUXILxP
+#EXTINF:-1 tvg-name="东北大姨嫁南洋" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/72ea0acbc4e41d9006d1d0e16e46fdf15322387a62c16ad3d14c3bcfd886a41a.jpg" x-year="2026" x-rating="0.0" group-title="juliang",东北大姨嫁南洋 (2026)
+https://jimaoys88.com/public/playback/b7528ee10257342dde799884e9198bc9/smart.m3u8
+#EXTINF:-1 tvg-name="中央情报局 第二季" tvg-logo="https://img.ukuapi88.com/upload/vod/20261007-1/280d41d8f30ce9c0ea004dd9a29d6c32.webp" x-year="2026" x-rating="0.0" group-title="U酷",中央情报局 第二季 (2026)
+https://ukzy.ukubf8.com/share/Skdz4OhD6A
+#EXTINF:-1 tvg-name="中央情报局第二季" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261208-1/13c0fc028b8e333303c42b68b8b9e3b1.jpg" x-year="2026" x-rating="0.0" group-title="牛牛资源网",中央情报局第二季 (2026)
+https://v15.gghijk.com/yyv15/202610/06/Kj0Mg9PjhX27/video/index.m3u8
+#EXTINF:-1 tvg-name="书中悲情女配，打拼事业不恋旧情" tvg-logo="https://www.mdzypic.com/upload/vod/20261208-1/f2e5b2200025e884cab03b8c0827f895.jpg" x-year="2026" x-rating="0.0" group-title="魔都资源网",书中悲情女配，打拼事业不恋旧情 (2026)
+https://play.modujx17.com/20261207/rjPWeAfK/index.m3u8
+#EXTINF:-1 tvg-name="乱世千金倪亚?利斯顿转生为娇弱千金的弑神武人华丽无双录" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261208-1/ca71dce1c1020e003489f9320be485e3.jpg" x-year="2026" x-rating="0.0" group-title="牛牛资源网",乱世千金倪亚?利斯顿转生为娇弱千金的弑神武人华丽无双录 (2026)
+https://v15.gghijk.com/yyv15/202610/06/DT6V6KDFuH27/video/index.m3u8
+#EXTINF:-1 tvg-name="乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双" tvg-logo="https://www.imgzy360.com:7788/upload/vod/20261006-1/a8ddf4bca04a14e3476b308fd3cd86c1.webp" x-year="2026" x-rating="0.0" group-title="360资源站",乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双 (2026)
+https://vod1.maowushi.com/20261006/6Uha6Vnt/index.m3u8
+#EXTINF:-1 tvg-name="五零崽崽：我真是一颗好蛋第4季" tvg-logo="https://www.mdzypic.com/upload/vod/20261208-1/685310a9a16dd4336d67884abfaa386f.jpg" x-year="2026" x-rating="0.0" group-title="魔都资源网",五零崽崽：我真是一颗好蛋第4季 (2026)
+https://play.modujx17.com/20261207/wq8q08gC/index.m3u8
+#EXTINF:-1 tvg-name="亲王府继兄宠我如宝・亲哥却后悔了" tvg-logo="https://img.ukuapi88.com/upload/vod/20261208-1/a8515189aab3bb1907a1f80a8407e4a6.jpg" x-year="2026" x-rating="0.0" group-title="U酷",亲王府继兄宠我如宝・亲哥却后悔了 (2026)
+https://ukzyvod3.ukubf5.com/share/TJkl8yWj4b
+#EXTINF:-1 tvg-name="人气美食" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261208-1/80bcd3ee1f34ad94557530c93a5df090.jpg" x-year="2007" x-rating="0.0" group-title="牛牛资源网",人气美食 (2007)
 https://v14.gghijk.com/yyv14/202608/26/n4YCi1A36Q27/video/index.m3u8
-#EXTINF:-1 tvg-name="从邪恶中拯救我" tvg-logo="https://tyyswimg3.com/upload/vod/20261207-1/59534c2b728425aebdda4f10f4f4842c.jpg" x-year="2020" x-rating="0.0" group-title="天涯影视资源",从邪恶中拯救我 (2020)
+#EXTINF:-1 tvg-name="从邪恶中拯救我" tvg-logo="https://tyyswimg3.com/upload/vod/20261208-1/81a97316d587191c1f447301b3fa8a19.jpg" x-year="2020" x-rating="0.0" group-title="天涯影视资源",从邪恶中拯救我 (2020)
 https://tyyszywvod1.com/videos/202602/01/697d36ce10bfa7b78fa8406a/ac4gge/index.m3u8
-#EXTINF:-1 tvg-name="以仙之名，纵横凡尘" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261208-1/b03f7372a35ace6111488d3738e36973.jpg" x-year="2026" x-rating="0.0" group-title="牛牛资源网",以仙之名，纵横凡尘 (2026)
-https://v15.gghijk.com/yyv15/202612/07/U0hqsSUujz19/video/index.m3u8
-#EXTINF:-1 tvg-name="你好,身为魔女的我,被心上人委托制作迷情药" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/9aac563d05fd5b7dbbdefa9ab48a8fdccd39ebe743d88194d16f47176c093d2a.jpg" x-year="2026" x-rating="0.0" group-title="juliang",你好,身为魔女的我,被心上人委托制作迷情药 (2026)
-https://jimaoys92.com/public/playback/4b11fdc66189c5b0c7ccfc539fad7f5a/smart.m3u8
-#EXTINF:-1 tvg-name="你好、我是受心上人所托来做恋爱药的魔女" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261207-1/5abc3b4791c65ab1880892bd9b0fc4a0.jpg" x-year="2026" x-rating="0.0" group-title="牛牛资源网",你好、我是受心上人所托来做恋爱药的魔女 (2026)
-https://v15.gghijk.com/yyv15/202610/05/NxZ5tEdP2g27/video/index.m3u8
-#EXTINF:-1 tvg-name="你的保安 李宝安" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/b79a6ae1ec5ef3d05a006ee97afaebe8f39c5aa117d11224263507ecff726758.webp" x-year="2026" x-rating="0.0" group-title="juliang",你的保安 李宝安 (2026)
-https://jimaoys94.com/public/playback/4c00b8dfc1288ccd6c8f603bf930b57b/smart.m3u8
-#EXTINF:-1 tvg-name="借命灯" tvg-logo="https://tyyswimg3.com/upload/vod/20261207-1/46b14f4a72b38b4fcdc2a57354c62c02.jpg" x-year="2026" x-rating="0.0" group-title="天涯影视资源",借命灯 (2026)
-https://tyyszywvod2.com/videos/202610/25/6add7bc51e5c4ff435024690/698afd/index.m3u8
-#EXTINF:-1 tvg-name="倾心蚀骨：重生女配自救指南" tvg-logo="https://img.ukuapi88.com/upload/vod/20261207-1/e9693d22319a66631bec2d6d4de3ee21.jpg" x-year="2026" x-rating="0.0" group-title="U酷",倾心蚀骨：重生女配自救指南 (2026)
-https://ukzyvod3.ukubf5.com/share/CNI9tM2UyT
+#EXTINF:-1 tvg-name="仙尊归来镇凡尘" tvg-logo="https://www.mdzypic.com/upload/vod/20261208-1/472a98def4d0f673f5936af0bb1e6b70.jpg" x-year="2026" x-rating="0.0" group-title="魔都资源网",仙尊归来镇凡尘 (2026)
+https://play.modujx17.com/20261207/HJA6BsFE/index.m3u8
+#EXTINF:-1 tvg-name="伦敦只有谋杀" tvg-logo="https://img.ukuapi88.com/upload/vod/20261208-1/4f0eb74e5bd9156b5efb35d16f51510c.webp" x-year="2026" x-rating="0.0" group-title="U酷",伦敦只有谋杀 (2026)
+https://ukzy.ukubf8.com/share/QlrjeQ54zy
+#EXTINF:-1 tvg-name="你好、我是受心上人所托来做恋爱药的魔女。" tvg-logo="https://img.ukuapi88.com/upload/vod/20261006-1/a2d4d5878d1f502bc8e4f6e49ea54571.webp" x-year="2026" x-rating="0.0" group-title="U酷",你好、我是受心上人所托来做恋爱药的魔女。 (2026)
+https://ukzy.ukubf3.com/share/vjolGyaftZ
+#EXTINF:-1 tvg-name="保卫国土" tvg-logo="https://tyyswimg3.com/upload/vod/20261208-1/36df3d5d660d7ead18132e451a16f284.jpg" x-year="2026" x-rating="0.0" group-title="天涯影视资源",保卫国土 (2026)
+https://tyyszywvod2.com/videos/202610/23/6adaf5de314e3d44714974f8/9fb100/index.m3u8
+#EXTINF:-1 tvg-name="偏爱之恋" tvg-logo="https://empimage.slcache.com/metadata/artwork/tmdb/tv/301355/poster/a10c2e31eedcca1e664ff96f491eb53ca71424124e3655d84cc4fe7a0073a1ee.webp" x-year="2025" x-rating="0.0" group-title="juliang",偏爱之恋 (2025)
+https://jimaoys90.com/public/playback/d6f0e7dadc077d5de921fe2027468abf/smart.m3u8
+#EXTINF:-1 tvg-name="偏爱之恋2" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261208-1/856e38ed655722d6bee1be5f97c0f83a.jpg" x-year="2026" x-rating="0.0" group-title="牛牛资源网",偏爱之恋2 (2026)
+https://v15.gghijk.com/yyv15/202610/20/E0prYuFHRJ27/video/index.m3u8
+#EXTINF:-1 tvg-name="偶然回来的一天" tvg-logo="https://www.imgzy360.com:7788/upload/vod/20261204-1/2c9554554aecb63112583e56f50619d9.webp" x-year="1996" x-rating="0.0" group-title="360资源站",偶然回来的一天 (1996)
+https://vod1.maowushi.com/20261204/8goFlAgI/index.m3u8
+#EXTINF:-1 tvg-name="傲风" tvg-logo="https://tyyswimg3.com/upload/vod/20261208-1/844827dc073676d9f4480868e782023a.webp" x-year="2026" x-rating="0.0" group-title="天涯影视资源",傲风 (2026)
+https://tyyszywvod2.com/videos/202611/27/6b0929dc111492f4c5d48f3a/f6ea57/index.m3u8
+#EXTINF:-1 tvg-name="克拉拉与太阳" tvg-logo="https://www.mdzypic.com/upload/vod/20261208-1/499dd39aced7c77ec4e8fc6aa6b566bf.webp" x-year="2025" x-rating="0.0" group-title="魔都资源网",克拉拉与太阳 (2025)
+https://play.modujx17.com/20261208/kAhP56hi/index.m3u8
+#EXTINF:-1 tvg-name="全能职业第四季" tvg-logo="https://img.ukuapi88.com/upload/vod/20261208-1/b2364f87f32022823e70afed73439bb6.jpg" x-year="2026" x-rating="0.0" group-title="U酷",全能职业第四季 (2026)
+https://ukzyvod3.ukubf5.com/share/KawsdcDrhk
+#EXTINF:-1 tvg-name="八零小夫妻，闷声赚大钱第五季" tvg-logo="https://img.ukuapi88.com/upload/vod/20261208-1/4541d7884483d293104496f0fee2d258.jpg" x-year="2026" x-rating="0.0" group-title="U酷",八零小夫妻，闷声赚大钱第五季 (2026)
+https://ukzyvod3.ukubf5.com/share/YIUvfxJd8B
+#EXTINF:-1 tvg-name="六人定律" tvg-logo="https://www.mdzypic.com/upload/vod/20260925-1/3edd642befbe1a82709f5cf69998e092.jpg" x-year="2026" x-rating="0.0" group-title="魔都资源网",六人定律 (2026)
+https://play.modujx17.com/20260925/BxzUiu8R/index.m3u8
+#EXTINF:-1 tvg-name="六十岁，正是闯的年纪" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261209-1/22cd49dedf92375476f8bbce29f378fe.jpg" x-year="2026" x-rating="0.0" group-title="牛牛资源网",六十岁，正是闯的年纪 (2026)
+https://v15.gghijk.com/yyv15/202612/08/wAqMKnfNH821/video/index.m3u8
 #EXTINF:-1 tvg-name="冒牌王妃" tvg-logo="https://www.mdzypic.com/upload/vod/20261205-1/91b51f85bf2939c2393cc212f3877fb3.jpg" x-year="2026" x-rating="0.0" group-title="魔都资源网",冒牌王妃 (2026)
 https://play.modujx17.com/20261205/NcchCcxo/index.m3u8
-#EXTINF:-1 tvg-name="凡人修仙之一罐灵草到道祖第四十二季" tvg-logo="https://img.ukuapi88.com/upload/vod/20261207-1/4873e0ec17ee801a275c96c9f5edf890.jpg" x-year="2026" x-rating="0.0" group-title="U酷",凡人修仙之一罐灵草到道祖第四十二季 (2026)
-https://ukzyvod3.ukubf5.com/share/e7xpQHpnCd
-#EXTINF:-1 tvg-name="凡女仙途" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261208-1/bab4f49c923a7056a2a1e5d0cac0ee1d.jpg" x-year="2026" x-rating="0.0" group-title="牛牛资源网",凡女仙途 (2026)
-https://v15.gghijk.com/yyv15/202612/07/d6GEr9ad8e19/video/index.m3u8
-#EXTINF:-1 tvg-name="创业面对面" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261208-1/0296d049dd24c5a3bcfcfb08add3de81.jpg" x-year="2026" x-rating="0.0" group-title="牛牛资源网",创业面对面 (2026)
-https://v3.gghijk.com/yyv3/202606/22/STtJZ0SFXR27/video/index.m3u8
-#EXTINF:-1 tvg-name="初入职场，我帮随性老板处理大小麻烦" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261208-1/5761f8a654c9bfc0f16d7dd5b8c43c60.jpg" x-year="2026" x-rating="0.0" group-title="牛牛资源网",初入职场，我帮随性老板处理大小麻烦 (2026)
-https://v15.gghijk.com/yyv15/202612/07/iHJ7Z1vfxZ19/video/index.m3u8
-#EXTINF:-1 tvg-name="十年爱意凋零" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/7b4c93af96ab9405b6d9007a5fab0da752ab2cb2c4fc027ddc2ca71f058a7aea.jpg" x-year="2026" x-rating="0.0" group-title="juliang",十年爱意凋零 (2026)
-https://jimaoys88.com/public/playback/6f7e3b9d0f588662d0825f7a58971bb3/smart.m3u8
-#EXTINF:-1 tvg-name="千里奔赴那天，我清醒离场" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/8e078f40184a398a5b1092e07b23f394be23f0d1f291da46d59130d21d239235.jpg" x-year="2026" x-rating="0.0" group-title="juliang",千里奔赴那天，我清醒离场 (2026)
-https://jimaoys88.com/public/playback/89673586b077b48ab22ff3f8b8bc2951/smart.m3u8
-#EXTINF:-1 tvg-name="向前一步2026" tvg-logo="https://www.imgzy360.com:7788/upload/vod/20260512-1/45742e0a360005a219286fd3c4eabd7b.webp" x-year="2026" x-rating="0.0" group-title="360资源站",向前一步2026 (2026)
-https://vod1.maowushi.com/20260512/j6GrwDyW/index.m3u8
-#EXTINF:-1 tvg-name="吾妻初年，吾爱卿卿" tvg-logo="https://img.ukuapi88.com/upload/vod/20261207-1/054cd64aa2ffe3e19e794138fd09c2d5.jpg" x-year="2026" x-rating="0.0" group-title="U酷",吾妻初年，吾爱卿卿 (2026)
-https://ukzyvod3.ukubf5.com/share/plK446MocH
-#EXTINF:-1 tvg-name="哈哈哈哈哈 特别篇" tvg-logo="https://tu.iqiyizyimg.com/upload/vod/20261206-1/489f4976ee0f1733761f4b28c69194b3.webp" x-year="2026" x-rating="0.0" group-title="爱奇艺资源站",哈哈哈哈哈 特别篇 (2026)
-https://play.ly166.com:65/videos/20261206/6b14f48c06206cf1f5f9366c/2c5gfa/index.m3u8
-#EXTINF:-1 tvg-name="哈哈哈哈哈特别篇" tvg-logo="https://www.imgzy360.com:7788/upload/vod/20261206-1/56c1fffee80d09e7459ee4de82c14cae.jpg" x-year="2026" x-rating="0.0" group-title="360资源站",哈哈哈哈哈特别篇 (2026)
-https://vod1.maowushi.com/20261206/EVWcYOIH/index.m3u8
-#EXTINF:-1 tvg-name="哥哥的兄弟对我蓄谋已久" tvg-logo="https://img.ukuapi88.com/upload/vod/20261207-1/0ef74441134fc955b0ae5de295671fa8.jpg" x-year="2026" x-rating="0.0" group-title="U酷",哥哥的兄弟对我蓄谋已久 (2026)
-https://ukzyvod3.ukubf5.com/share/5gqp4N8Gxw
-#EXTINF:-1 tvg-name="噬心蛊：摄政王的重生毒妃" tvg-logo="https://img.ukuapi88.com/upload/vod/20261207-1/e94105bc6ed14d9c748eff315252d987.jpg" x-year="2026" x-rating="0.0" group-title="U酷",噬心蛊：摄政王的重生毒妃 (2026)
-https://ukzyvod3.ukubf5.com/share/bYT5R464s8
-#EXTINF:-1 tvg-name="因为鼠标光标似乎可以操控现实，所以我要疯狂点击女孩子" tvg-logo="https://www.mdzypic.com/upload/vod/20261015-1/773bf599ac251d0383efd0490527f3ed.jpg" x-year="2026" x-rating="0.0" group-title="魔都资源网",因为鼠标光标似乎可以操控现实，所以我要疯狂点击女孩子 (2026)
-https://play.modujx17.com/20261015/h2pPZocU/index.m3u8
-#EXTINF:-1 tvg-name="困龙出世" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/256777e89f5dbe9e63b5db5f4a001912c0988fac82df6dcf99363811a004aede.jpg" x-year="2026" x-rating="0.0" group-title="juliang",困龙出世 (2026)
-https://jimaoys88.com/public/playback/0825871e29cc712629a95ffb1c42377f/smart.m3u8
-#EXTINF:-1 tvg-name="多伦多法律与秩序：犯罪倾向第四季" tvg-logo="https://tu.iqiyizyimg.com/upload/vod/20261005-1/cfd5f8b1650ec9e575a78a2806855545.webp" x-year="2026" x-rating="0.0" group-title="爱奇艺资源站",多伦多法律与秩序：犯罪倾向第四季 (2026)
-https://play.ly166.com:65/videos/20261005/6ac32091eab8874c97baed15/54e74g/index.m3u8
-#EXTINF:-1 tvg-name="天命在我手" tvg-logo="https://tyyswimg3.com/upload/vod/20261207-1/5e0b8ce29a354ad7e1e76ad3c72ea1a5.jpg" x-year="2026" x-rating="0.0" group-title="天涯影视资源",天命在我手 (2026)
-https://tyyszywvod2.com/videos/202612/05/6b139cceed8ccc4491c3f322/8bbef5/index.m3u8
-#EXTINF:-1 tvg-name="太阳永远照耀的地方" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/b09c28b0fd07f3a81dc91435f9751c648a30c56947f33f6a4a3ee96bb59a5fb6.webp" x-year="未知" x-rating="0.0" group-title="juliang",太阳永远照耀的地方
-https://jimaoys94.com/public/playback/1a7a4ed26b58a3d5a20e2628bee00fdf/smart.m3u8
-#EXTINF:-1 tvg-name="太阳永远照耀的地方第二季" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261208-1/988368ec6df13d837b43636e9c6aa8dc.jpg" x-year="2026" x-rating="0.0" group-title="牛牛资源网",太阳永远照耀的地方第二季 (2026)
-https://v13.gghijk.com/yyv13/202611/21/ACJxs5pTH424/video/index.m3u8
-#EXTINF:-1 tvg-name="失踪八年回归，妻子全家装富护我" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261208-1/d1774763a05ec21c3aa50a7072a6d798.jpg" x-year="2026" x-rating="0.0" group-title="牛牛资源网",失踪八年回归，妻子全家装富护我 (2026)
-https://v15.gghijk.com/yyv15/202612/07/SFTLWbKg6u21/video/index.m3u8
-#EXTINF:-1 tvg-name="奔跑吧·大湾区篇" tvg-logo="https://www.imgzy360.com:7788/upload/vod/20261121-1/b9aa03f92f9ad20ae553655245e16343.webp" x-year="2026" x-rating="0.0" group-title="360资源站",奔跑吧·大湾区篇 (2026)
-https://vod1.maowushi.com/20261130/a8rbiM5J/index.m3u8
-#EXTINF:-1 tvg-name="女友的朋友" tvg-logo="https://www.mdzypic.com/upload/vod/20261005-1/1cda4822fff6db2b2a10cc91d0167e90.webp" x-year="2026" x-rating="0.0" group-title="魔都资源网",女友的朋友 (2026)
-https://play.modujx17.com/20261005/WMfJnCYA/index.m3u8
+#EXTINF:-1 tvg-name="凤鸣天京" tvg-logo="https://www.imgzy360.com:7788/upload/vod/20261208-1/1ad64851dfb3e6db338bf855bd28d67e.jpg" x-year="2026" x-rating="0.0" group-title="360资源站",凤鸣天京 (2026)
+https://vod1.maowushi.com/20261208/vyzbx2SV/index.m3u8
+#EXTINF:-1 tvg-name="别叫姐姐2" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261209-1/4087b0ff654d38b21b1284472f1c9a24.jpg" x-year="2026" x-rating="0.0" group-title="牛牛资源网",别叫姐姐2 (2026)
+https://v15.gghijk.com/yyv15/202612/08/cwp5AnL8jj27/video/index.m3u8
+#EXTINF:-1 tvg-name="别惹她，她姐是绝世狠人" tvg-logo="https://tu.iqiyizyimg.com/upload/vod/20261208-1/7f0dcfe370188cca95f85bc07166c82b.jpg" x-year="2026" x-rating="0.0" group-title="爱奇艺资源站",别惹她，她姐是绝世狠人 (2026)
+https://play.ly166.com:65/videos/20261208/6b16f86206206cf1f507fde6/f8b20a/index.m3u8
+#EXTINF:-1 tvg-name="前男友他嘴硬心软" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261209-1/bb1e0475f3422a3f728aedfceb042673.jpg" x-year="2026" x-rating="0.0" group-title="牛牛资源网",前男友他嘴硬心软 (2026)
+https://v15.gghijk.com/yyv15/202612/08/uttg7KW2uz20/video/index.m3u8
+#EXTINF:-1 tvg-name="医女风华：流放北疆第十五季" tvg-logo="https://img.ukuapi88.com/upload/vod/20261208-1/5604ca6bda5a4b73632caa170e7b3559.jpg" x-year="2026" x-rating="0.0" group-title="U酷",医女风华：流放北疆第十五季 (2026)
+https://ukzyvod3.ukubf5.com/share/HiEyYxQItQ
+#EXTINF:-1 tvg-name="十六夜膳房" tvg-logo="https://tyyswimg3.com/upload/vod/20261208-1/967089c4a58892fc4b8df860714db8cb.jpg" x-year="2026" x-rating="0.0" group-title="天涯影视资源",十六夜膳房 (2026)
+https://tyyszywvod2.com/videos/202610/13/6acdc10e884f15f3962d62fa/b84b74/index.m3u8
+#EXTINF:-1 tvg-name="十年爱意凋零" tvg-logo="https://www.mdzypic.com/upload/vod/20261208-1/87a9b58afb74a4a074f04e16a91ae0fe.jpg" x-year="2026" x-rating="0.0" group-title="魔都资源网",十年爱意凋零 (2026)
+https://play.modujx17.com/20261207/NOZPjSoq/index.m3u8
+#EXTINF:-1 tvg-name="千里奔赴那天，我清醒离场" tvg-logo="https://tu.iqiyizyimg.com/upload/vod/20261208-1/527788b00125789313b79c589c72ecaa.jpg" x-year="2026" x-rating="0.0" group-title="爱奇艺资源站",千里奔赴那天，我清醒离场 (2026)
+https://play.ly166.com:65/videos/20261208/6b16f1d306206cf1f5f8f6c6/48504b/index.m3u8
+#EXTINF:-1 tvg-name="厉总，夫人带娃跑路了第二季" tvg-logo="https://img.ukuapi88.com/upload/vod/20261208-1/e0feb612d469bf87b20862f2fd20c5db.jpg" x-year="2026" x-rating="0.0" group-title="U酷",厉总，夫人带娃跑路了第二季 (2026)
+https://ukzyvod3.ukubf5.com/share/7CfXYr0xcb
+#EXTINF:-1 tvg-name="反诈对决" tvg-logo="https://www.imgzy360.com:7788/upload/vod/20261128-1/c96377d001ba632af653a6917b7c640e.jpg" x-year="2026" x-rating="0.0" group-title="360资源站",反诈对决 (2026)
+https://vod1.maowushi.com/20261128/kwXmwkA1/index.m3u8
+#EXTINF:-1 tvg-name="四个黄毛义父带我平步上青云" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/2426395098465c42492efbd43da7b8c343201b7876a18db22610bde335c64f56.jpg" x-year="2026" x-rating="0.0" group-title="juliang",四个黄毛义父带我平步上青云 (2026)
+https://jimaoys88.com/public/playback/75e998606d22f4dec016a5bfdfa80be0/smart.m3u8
+#EXTINF:-1 tvg-name="因为是单身2" tvg-logo="https://img.bdzyimg1.com/upload/vod/20261208-1/780ef2208f4cc4e83fb60f236885efa5.jpg" x-year="2026" x-rating="0.0" group-title="百度资源",因为是单身2 (2026)
+https://b3.bdzybf22.com/videos/202612/08/6b1790a66a19a72cf364031f/7b5fa2/index.m3u8
+#EXTINF:-1 tvg-name="圣丹尼斯医院" tvg-logo="https://empimage.slcache.com/metadata/artwork/tmdb/tv/251941/poster/1e22c044e9dc33b6274ea663ecb25858de7b8752dfb9f3467325a4fcfff21b45.webp" x-year="2024" x-rating="0.0" group-title="juliang",圣丹尼斯医院 (2024)
+https://jimaoys94.com/public/playback/256111dd32bc66e08c4ba859a9b56a01/smart.m3u8
+#EXTINF:-1 tvg-name="圣丹尼斯医院 第三季" tvg-logo="https://img.ukuapi88.com/upload/vod/20261117-1/44f8d1f05ce837e827ff61ded6954e12.webp" x-year="2026" x-rating="0.0" group-title="U酷",圣丹尼斯医院 第三季 (2026)
+https://ukzy.ukubf8.com/share/eEI8EviHhX
+#EXTINF:-1 tvg-name="圣丹尼斯医院第三季" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261208-1/93b97fed9d517e3586bdc3d69be7d182.jpg" x-year="2026" x-rating="0.0" group-title="牛牛资源网",圣丹尼斯医院第三季 (2026)
+https://v13.gghijk.com/yyv13/202611/11/2mc49Mi73b27/video/index.m3u8
+#EXTINF:-1 tvg-name="基督山伯爵夫人" tvg-logo="https://tyyswimg3.com/upload/vod/20261208-1/d132555f4058d576ccab93312ea6c1c1.jpg" x-year="2026" x-rating="0.0" group-title="天涯影视资源",基督山伯爵夫人 (2026)
+https://tyyszywvod2.com/videos/202611/17/6afc488d77b380447023b31f/5feca6/index.m3u8
+#EXTINF:-1 tvg-name="基督山伯爵夫人" tvg-logo="https://img.ukuapi88.com/upload/vod/20261117-1/18e309779bf86276422e551b08e1131a.webp" x-year="2027" x-rating="0.0" group-title="U酷",基督山伯爵夫人 (2027)
+https://ukzy.ukubf8.com/share/uTL7Ysp0L8
+#EXTINF:-1 tvg-name="塔尔萨之王第四季" tvg-logo="https://www.mdzypic.com/upload/vod/20261017-1/d8c4392bf3f11d1361e1a90e9652a2b3.webp" x-year="2026" x-rating="0.0" group-title="魔都资源网",塔尔萨之王第四季 (2026)
+https://play.modujx17.com/20261017/CFKtOuGS/index.m3u8
+#EXTINF:-1 tvg-name="夏日的星星" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261208-1/e7df150837dede90be6f1308031d38e9.jpg" x-year="2026" x-rating="0.0" group-title="牛牛资源网",夏日的星星 (2026)
+https://v15.gghijk.com/yyv15/202611/11/DZjWn06hXk27/video/index.m3u8
+#EXTINF:-1 tvg-name="大山里的孩子2026" tvg-logo="https://img.ukuapi88.com/upload/vod/20261208-1/556974fda3f5ac2d21e8ae39c1cbf2f5.jpg" x-year="2026" x-rating="0.0" group-title="U酷",大山里的孩子2026 (2026)
+https://ukzyvod3.ukubf5.com/share/5kJbBRe8uc
+#EXTINF:-1 tvg-name="大提琴遇见梨想型" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/9f39073d58f8a2688fb75a4dfb00921b214718088a548b1ed7be1f221627d334.jpg" x-year="2026" x-rating="0.0" group-title="juliang",大提琴遇见梨想型 (2026)
+https://jimaoys88.com/public/playback/3bc2f98ce3b36e2b1edd6494e60b33e9/smart.m3u8
+#EXTINF:-1 tvg-name="大楼里只有谋杀第六季" tvg-logo="https://www.mdzypic.com/upload/vod/20261208-1/3652baed1fc93667588ba625fc443ea9.webp" x-year="2026" x-rating="0.0" group-title="魔都资源网",大楼里只有谋杀第六季 (2026)
+https://play.modujx17.com/20261208/AeZ83qfo/index.m3u8
+#EXTINF:-1 tvg-name="天命在我手" tvg-logo="https://www.imgzy360.com:7788/upload/vod/20261205-1/0686b7664bc5d23dc96b9e80167c8eb2.jpg" x-year="2026" x-rating="0.0" group-title="360资源站",天命在我手 (2026)
+https://vod1.maowushi.com/20261205/U49LLZ1D/index.m3u8
+#EXTINF:-1 tvg-name="天命相师" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261209-1/9fe097961c314f0643ad2cd314a1084d.jpg" x-year="2026" x-rating="0.0" group-title="牛牛资源网",天命相师 (2026)
+https://v15.gghijk.com/yyv15/202612/08/DMbG1vQXGx24/video/index.m3u8
+#EXTINF:-1 tvg-name="失踪八年回归，妻子全家装富护我" tvg-logo="https://www.mdzypic.com/upload/vod/20261208-1/cf2ceb5a9ba477742011b078f9201c6d.jpg" x-year="2026" x-rating="0.0" group-title="魔都资源网",失踪八年回归，妻子全家装富护我 (2026)
+https://play.modujx17.com/20261207/W83YAV2Y/index.m3u8
+#EXTINF:-1 tvg-name="契约婚姻" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/2457d51aef7dcdde7b04ed3e7ca055c78d4eb796c292a873f70667606e2c0843.jpg" x-year="2026" x-rating="0.0" group-title="juliang",契约婚姻 (2026)
+https://jimaoys90.com/public/playback/3dda54598f10db1311ad096d6451a6ad/smart.m3u8
+#EXTINF:-1 tvg-name="奔跑吧·大湾区篇" tvg-logo="https://tyyswimg3.com/upload/vod/20261208-1/d46856ff6d368bc3cb60d27f3d1d9c90.jpg" x-year="2026" x-rating="0.0" group-title="天涯影视资源",奔跑吧·大湾区篇 (2026)
+https://tyyszywvod2.com/videos/202611/22/6b01c46bb86465f47d8ea5cc/6d11e6/index.m3u8
 #EXTINF:-1 tvg-name="女子奇袭队" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/f4a9937709e94aba3564dba30f8e66c88086e5ba109c356bd69a71688872bdfc.jpg" x-year="2015" x-rating="0.0" group-title="juliang",女子奇袭队 (2015)
 https://jimaoys94.com/public/playback/b1ba83b29bcda4ab772fe79a140ecbc8/smart.m3u8
-#EXTINF:-1 tvg-name="妈祖在人间" tvg-logo="https://www.mdzypic.com/upload/vod/20261124-1/a92614cf6ce9648e36d344e0e77f389c.webp" x-year="2026" x-rating="0.0" group-title="魔都资源网",妈祖在人间 (2026)
-https://play.modujx17.com/20261124/ZhAGNmdp/index.m3u8
-#EXTINF:-1 tvg-name="小泉都市第六季" tvg-logo="https://img.ukuapi88.com/upload/vod/20261207-1/e4d6cc7d19e9e9625653bb9c9708d817.jpg" x-year="2026" x-rating="0.0" group-title="U酷",小泉都市第六季 (2026)
-https://ukzyvod3.ukubf5.com/share/RrGpmvpnHa
-#EXTINF:-1 tvg-name="小猪呆呆第一季" tvg-logo="https://www.mdzypic.com/upload/vod/20261207-1/7460cefe52cafbbced0442a661df99d3.jpg" x-year="2026" x-rating="0.0" group-title="魔都资源网",小猪呆呆第一季 (2026)
-https://play.modujx17.com/20261207/dyDp5isP/index.m3u8
-#EXTINF:-1 tvg-name="小猪呆呆第二季" tvg-logo="https://www.mdzypic.com/upload/vod/20261207-1/af8402abf8efb9ae4cf2efff75bee911.jpg" x-year="2026" x-rating="0.0" group-title="魔都资源网",小猪呆呆第二季 (2026)
-https://play.modujx17.com/20261207/kOSkFACs/index.m3u8
-#EXTINF:-1 tvg-name="帐中香第三季" tvg-logo="https://www.mdzypic.com/upload/vod/20261207-1/8662a8672b27f6579d40d6f7483b992d.jpg" x-year="2026" x-rating="0.0" group-title="魔都资源网",帐中香第三季 (2026)
-https://play.modujx17.com/20261206/a8771eom/index.m3u8
-#EXTINF:-1 tvg-name="异人酒店2" tvg-logo="https://img.ukuapi88.com/upload/vod/20261005-1/c0c773795f069aabe58b44058a03f472.webp" x-year="2026" x-rating="0.0" group-title="U酷",异人酒店2 (2026)
-https://ukzy.ukubf3.com/share/CtHA2aydT7
-#EXTINF:-1 tvg-name="弃女换嫁，将门两相诺" tvg-logo="https://img.ukuapi88.com/upload/vod/20261207-1/9ec066309e93841b55a7b1e93c2241d0.jpg" x-year="2026" x-rating="0.0" group-title="U酷",弃女换嫁，将门两相诺 (2026)
-https://ukzyvod3.ukubf5.com/share/CPsZR6pdP8
-#EXTINF:-1 tvg-name="归国姐妹并肩，拆穿冒牌掌权者" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/157229a02ce024649dde3f0a5d1a11f5983e302e6fbaa2aed91c848c766d5c01.jpg" x-year="2026" x-rating="0.0" group-title="juliang",归国姐妹并肩，拆穿冒牌掌权者 (2026)
-https://jimaoys88.com/public/playback/397d2fc498b72ce337e04380679d7e1c/smart.m3u8
-#EXTINF:-1 tvg-name="当流光错付时" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/6534211a360a04e92aab4b7891436dd52880874c249afc57f2262a79142b23f3.jpg" x-year="2026" x-rating="0.0" group-title="juliang",当流光错付时 (2026)
-https://jimaoys88.com/public/playback/b410f0ec3db4ccef13012fb0bdc4a5fb/smart.m3u8
-#EXTINF:-1 tvg-name="心魔疗程" tvg-logo="https://tyyswimg3.com/upload/vod/20261207-1/a5239c23b70b10f5fdbb0f669e76d17e.jpg" x-year="2026" x-rating="0.0" group-title="天涯影视资源",心魔疗程 (2026)
-https://tyyszywvod2.com/videos/202612/07/6b1646e03fce0af397222904/544152/index.m3u8
+#EXTINF:-1 tvg-name="女子推理社" tvg-logo="https://empimage.slcache.com/metadata/artwork/tmdb/tv/224755/poster/866ba64a09004f60e6d83fd8407d2c5a22b4c933d2e49517fe9978df0a7a3a96.webp" x-year="2023" x-rating="0.0" group-title="juliang",女子推理社 (2023)
+https://jimaoys90.com/public/playback/74b46d6a7288a0a8fa380871010550d2/smart.m3u8
+#EXTINF:-1 tvg-name="她叫江辛辛，果汁心事" tvg-logo="https://www.mdzypic.com/upload/vod/20261208-1/05c5e25162df8663aba575a792ad7b55.jpg" x-year="2026" x-rating="0.0" group-title="魔都资源网",她叫江辛辛，果汁心事 (2026)
+https://play.modujx17.com/20261207/LOGQ2gdJ/index.m3u8
+#EXTINF:-1 tvg-name="她的私心交易" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/83eaf2a6c02d724cf25dbd974bb76086ebd7ac103316440095c241a57683f0a4.webp" x-year="2026" x-rating="0.0" group-title="juliang",她的私心交易 (2026)
+https://jimaoys94.com/public/playback/0f39a50243e7c3c214bd437b78a0e799/smart.m3u8
+#EXTINF:-1 tvg-name="她自夜而来 第三季" tvg-logo="https://img.ukuapi88.com/upload/vod/20261208-1/47864526b7758b0bb455649cd3c67b9f.webp" x-year="2026" x-rating="0.0" group-title="U酷",她自夜而来 第三季 (2026)
+https://ukzyvod3.ukubf5.com/share/lUEELSa8qm
+#EXTINF:-1 tvg-name="娘娘，陛下失忆带一女子回宫第二季" tvg-logo="https://tu.iqiyizyimg.com/upload/vod/20261208-1/acbcc79a48d4a47efe3eb35101793a7f.jpg" x-year="2026" x-rating="0.0" group-title="爱奇艺资源站",娘娘，陛下失忆带一女子回宫第二季 (2026)
+https://play.ly166.com:65/videos/20261208/6b16f0ae06206cf1f5f5f0d9/2182gb/index.m3u8
+#EXTINF:-1 tvg-name="婚碎梦醒" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/72ebba1e9c344d000925cb25f19efc4d7c2cb59794eff08b1db1d0f9d3b3cd19.jpg" x-year="2026" x-rating="0.0" group-title="juliang",婚碎梦醒 (2026)
+https://jimaoys88.com/public/playback/0c389ef7912e7f2822ae9ce64196c028/smart.m3u8
+#EXTINF:-1 tvg-name="学法律的玄学大师，很常见吗第四季" tvg-logo="https://www.mdzypic.com/upload/vod/20261208-1/157120c42bef9e4efa2b47f04b6b014c.png" x-year="2026" x-rating="0.0" group-title="魔都资源网",学法律的玄学大师，很常见吗第四季 (2026)
+https://play.modujx17.com/20261207/0so4WBmM/index.m3u8
+#EXTINF:-1 tvg-name="室友偷我手机，我不惯她！" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261209-1/b3ac918892d54f17e69d60981e103760.jpg" x-year="2026" x-rating="0.0" group-title="牛牛资源网",室友偷我手机，我不惯她！ (2026)
+https://v15.gghijk.com/yyv15/202612/08/6GTDkQnAnC20/video/index.m3u8
+#EXTINF:-1 tvg-name="寸念难安" tvg-logo="https://img.ukuapi88.com/upload/vod/20261208-1/548ed228e66d7c2ddec076600740c2bc.jpg" x-year="2026" x-rating="0.0" group-title="U酷",寸念难安 (2026)
+https://ukzyvod3.ukubf5.com/share/vPmq0XSbZf
+#EXTINF:-1 tvg-name="寻色中国" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/e96f35652f348b36fc26f9bac8b23e5ba3a0960eb0460e27d845d5e622049eba.jpg" x-year="2025" x-rating="0.0" group-title="juliang",寻色中国 (2025)
+https://jimaoys94.com/public/playback/5e129f5686e0995d842a4b8f2fa9ff12/smart.m3u8
+#EXTINF:-1 tvg-name="寻色中国2" tvg-logo="https://www.mdzypic.com/upload/vod/20261127-1/9c75b5be9b46b7dc847e30bc79fc1122.webp" x-year="2026" x-rating="0.0" group-title="魔都资源网",寻色中国2 (2026)
+https://play.modujx17.com/20261127/1UM7Wan2/index.m3u8
+#EXTINF:-1 tvg-name="寻色中国第二季" tvg-logo="https://www.imgzy360.com:7788/upload/vod/20261127-1/8d219e8bfd16b45cbd2b98d425fb7de9.webp" x-year="2026" x-rating="0.0" group-title="360资源站",寻色中国第二季 (2026)
+https://vod1.maowushi.com/20261127/PRu9ckFT/index.m3u8
+#EXTINF:-1 tvg-name="幻想水浒传" tvg-logo="https://www.mdzypic.com/upload/vod/20261003-1/a0873b75422fc8262fe75d78af4e9bb3.webp" x-year="2026–" x-rating="0.0" group-title="魔都资源网",幻想水浒传 (2026–)
+https://play.modujx17.com/20261003/UTM8Lrgv/index.m3u8
 #EXTINF:-1 tvg-name="快乐老家 第二季" tvg-logo="https://img.ukuapi88.com/upload/vod/20261122-1/0d18583e465c21a44902800fa253bd30.jpg" x-year="2026" x-rating="0.0" group-title="U酷",快乐老家 第二季 (2026)
 https://ukzy.ukubf3.com/share/5nTSNiJQMb
-#EXTINF:-1 tvg-name="快乐老家2" tvg-logo="https://www.mdzypic.com/upload/vod/20261122-1/851cbd1a5543532c90c8d74a854d4f38.jpg" x-year="2026" x-rating="0.0" group-title="魔都资源网",快乐老家2 (2026)
-https://play.modujx17.com/20261122/GqKnVx9O/index.m3u8
-#EXTINF:-1 tvg-name="我家的小财迷有点甜" tvg-logo="https://img.ukuapi88.com/upload/vod/20261207-1/1cabe85f4c5f3a6506b07f756d06434a.jpg" x-year="2026" x-rating="0.0" group-title="U酷",我家的小财迷有点甜 (2026)
-https://ukzyvod3.ukubf5.com/share/0kE47k3YFT
-#EXTINF:-1 tvg-name="我拿什么奉献给你" tvg-logo="https://tyyswimg3.com/upload/vod/20261207-1/9306b726133c5141675bc1a546ef00c1.jpg" x-year="2018" x-rating="0.0" group-title="天涯影视资源",我拿什么奉献给你 (2018)
-https://tyyszywvod2.com/videos/202612/02/6b0fc47c77b3804470273091/c027cc/index.m3u8
-#EXTINF:-1 tvg-name="拔刺" tvg-logo="https://www.mdzypic.com/upload/vod/20261207-1/41d25f1932b169bdc43b6b4585fef25c.webp" x-year="2030" x-rating="0.0" group-title="魔都资源网",拔刺 (2030)
-https://play.modujx17.com/20261207/mIggsilh/index.m3u8
-#EXTINF:-1 tvg-name="拔刺" tvg-logo="https://www.imgzy360.com:7788/upload/vod/20261207-1/ec0f08c15cba93bb6eddbe3047f357eb.jpg" x-year="2026" x-rating="0.0" group-title="360资源站",拔刺 (2026)
-https://vod1.maowushi.com/20261207/z2Wfo37z/index.m3u8
-#EXTINF:-1 tvg-name="斗罗大陆4终极斗罗 动态漫画 合集" tvg-logo="https://img.ukuapi88.com/upload/vod/20240101-1/5ab971fd597e84fd07192f2e32d6ad6a.jpg" x-year="2024" x-rating="0.0" group-title="U酷",斗罗大陆4终极斗罗 动态漫画 合集 (2024)
-https://ukzy.ukubf3.com/share/3h1wMahnbtHU7Piq
-#EXTINF:-1 tvg-name="斯克鲁奇：恐怖圣诞颂歌" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/0b5876230875a8a6bf8e62b6af1d0173c3bd7e23107f706158fac3d4fba6f201.jpg" x-year="2026" x-rating="0.0" group-title="juliang",斯克鲁奇：恐怖圣诞颂歌 (2026)
-https://jimaoys96.com/public/playback/d185f68f56cd63b81ca6bc5afab78303/smart.m3u8
-#EXTINF:-1 tvg-name="斯宾塞马修斯的极限挑战" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/80e675199f26a6a3e32634e40645de21650d53722379d4c435897dfa0e674019.webp" x-year="2026" x-rating="0.0" group-title="juliang",斯宾塞马修斯的极限挑战 (2026)
-https://jimaoys96.com/public/playback/eaec65fbe79cd92b1cb90680701fbdcf/smart.m3u8
-#EXTINF:-1 tvg-name="斯诺克英锦赛32进16轮次:吴宜泽VS迈克尔·霍尔特" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/84e1371c3c909b091a41d1c7898121041e739fb1f7a55056799d1310435c242f.jpg" x-year="2026" x-rating="0.0" group-title="juliang",斯诺克英锦赛32进16轮次:吴宜泽VS迈克尔·霍尔特 (2026)
-https://jimaoys86.com/public/playback/b4a9cebfafad5a243648558b9068eeb4/smart.m3u8
-#EXTINF:-1 tvg-name="斯诺克英锦赛32进16轮次:贾德·特鲁姆普VS侯赛因·瓦菲" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/84e1371c3c909b091a41d1c7898121041e739fb1f7a55056799d1310435c242f.jpg" x-year="2026" x-rating="0.0" group-title="juliang",斯诺克英锦赛32进16轮次:贾德·特鲁姆普VS侯赛因·瓦菲 (2026)
-https://jimaoys86.com/public/playback/50762ef04a1346d94f9fa65dd27aec97/smart.m3u8
-#EXTINF:-1 tvg-name="新老娘舅" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261208-1/ffa6204d10293030268e429cc2a7446c.jpg" x-year="2012" x-rating="0.0" group-title="牛牛资源网",新老娘舅 (2012)
+#EXTINF:-1 tvg-name="快乐老家2" tvg-logo="https://www.imgzy360.com:7788/upload/vod/20261122-1/17f74e62c0f211dbdbca9e839b25075f.jpg" x-year="2026" x-rating="0.0" group-title="360资源站",快乐老家2 (2026)
+https://vod1.maowushi.com/20261122/7ztrDlia/index.m3u8
+#EXTINF:-1 tvg-name="快跑！孩子" tvg-logo="https://img.ukuapi88.com/upload/vod/20261208-1/f320eaa165a729863e8ba9dcefa206d1.jpg" x-year="2026" x-rating="0.0" group-title="U酷",快跑！孩子 (2026)
+https://ukzyvod3.ukubf5.com/share/11uvf4ZCC8
+#EXTINF:-1 tvg-name="恐怖副本：我的发财副本第六季" tvg-logo="https://tu.iqiyizyimg.com/upload/vod/20261208-1/dff76416e74ad11f4df99497d1e3976e.jpg" x-year="2026" x-rating="0.0" group-title="爱奇艺资源站",恐怖副本：我的发财副本第六季 (2026)
+https://play.ly166.com:65/videos/20261208/6b16e96c06206cf1f5e4bc68/d2eadg/index.m3u8
+#EXTINF:-1 tvg-name="情深朱砂落" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/a586ece92b4b016c58e19d0b514ddf72ef5e5ccddfe6331c25803f56f5c0e586.jpg" x-year="2026" x-rating="0.0" group-title="juliang",情深朱砂落 (2026)
+https://jimaoys88.com/public/playback/029da5d41b8057f9bcbfe35ed1b496e9/smart.m3u8
+#EXTINF:-1 tvg-name="惊觉身处故事，我偏不走原定结局" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/6ac101812db6d03665ae7ea924de21e89197a686564198a339ee552982f4f0f4.jpg" x-year="2026" x-rating="0.0" group-title="juliang",惊觉身处故事，我偏不走原定结局 (2026)
+https://jimaoys88.com/public/playback/bde781bc4d83442b5abc2ed30f8034e8/smart.m3u8
+#EXTINF:-1 tvg-name="我不当妻子了" tvg-logo="https://tyyswimg3.com/upload/vod/20261208-1/0690b975c5076d2c7735ff7ff333a7ad.jpg" x-year="2026" x-rating="0.0" group-title="天涯影视资源",我不当妻子了 (2026)
+https://tyyszywvod2.com/videos/202610/13/6ace474e77b38044701a4a40/3c0a36/index.m3u8
+#EXTINF:-1 tvg-name="我只想学习，却成电竞大魔王了第三季" tvg-logo="https://www.mdzypic.com/upload/vod/20261208-1/b5f68ef669d9e012c07ee982eba07a34.jpg" x-year="2026" x-rating="0.0" group-title="魔都资源网",我只想学习，却成电竞大魔王了第三季 (2026)
+https://play.modujx17.com/20261207/q9nvysw0/index.m3u8
+#EXTINF:-1 tvg-name="我只是大学生，办案才是副业第二季" tvg-logo="https://www.mdzypic.com/upload/vod/20261208-1/f09fcd02be296fe98052819370298043.jpg" x-year="2026" x-rating="0.0" group-title="魔都资源网",我只是大学生，办案才是副业第二季 (2026)
+https://play.modujx17.com/20261207/VriY04Ps/index.m3u8
+#EXTINF:-1 tvg-name="我拿什么奉献给你" tvg-logo="https://img.bdzyimg1.com/upload/vod/20261208-1/9fe5b93ef561dbee88b011dc29011bca.jpg" x-year="2018" x-rating="0.0" group-title="百度资源",我拿什么奉献给你 (2018)
+https://b3.bdzybf22.com/videos/202612/02/6b0fbe48f9f6ff25c6f79f52/ae77df/index.m3u8
+#EXTINF:-1 tvg-name="我越丢脸越无敌第三季" tvg-logo="https://www.mdzypic.com/upload/vod/20261208-1/10468fb022ed812a41787c61adb0bd59.jpg" x-year="2026" x-rating="0.0" group-title="魔都资源网",我越丢脸越无敌第三季 (2026)
+https://play.modujx17.com/20261207/bLWigoXc/index.m3u8
+#EXTINF:-1 tvg-name="我都元婴期了，你跟我说开学第六季" tvg-logo="https://www.mdzypic.com/upload/vod/20261208-1/3a8f2447c035fdad24490cd75a4c66a8.jpg" x-year="2026" x-rating="0.0" group-title="魔都资源网",我都元婴期了，你跟我说开学第六季 (2026)
+https://play.modujx17.com/20261207/PQwt265N/index.m3u8
+#EXTINF:-1 tvg-name="拔刺" tvg-logo="https://img.bdzyimg1.com/upload/vod/20261208-1/fa87d0b5eb6e3cb686340a1291473a6d.jpg" x-year="2026" x-rating="0.0" group-title="百度资源",拔刺 (2026)
+https://b3.bdzybf22.com/videos/202612/07/6b164e8ff9f6ff25c6023657/87dc04/index.m3u8
+#EXTINF:-1 tvg-name="携家赴荒，她把荒庄建成安乐乡" tvg-logo="https://www.mdzypic.com/upload/vod/20261208-1/de5fc1979af5d61ac32045aa545d0ecd.jpg" x-year="2026" x-rating="0.0" group-title="魔都资源网",携家赴荒，她把荒庄建成安乐乡 (2026)
+https://play.modujx17.com/20261207/EBWDSWmp/index.m3u8
+#EXTINF:-1 tvg-name="救命病栋24小时第6季" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261208-1/931584ab62aa0f9bd2098f78287c9a06.jpg" x-year="2026" x-rating="0.0" group-title="牛牛资源网",救命病栋24小时第6季 (2026)
+https://v15.gghijk.com/yyv15/202610/13/cXwh29Q8K327/video/index.m3u8
+#EXTINF:-1 tvg-name="新人教练金软景2" tvg-logo="https://img.bdzyimg1.com/upload/vod/20261208-1/63367e2318f58fb72d66b3d038604621.jpg" x-year="2026" x-rating="0.0" group-title="百度资源",新人教练金软景2 (2026)
+https://b3.bdzybf22.com/videos/202611/11/6af43620b42238c0def3c505/34c075/index.m3u8
+#EXTINF:-1 tvg-name="新老娘舅" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261209-1/0777455f369bc0b99eebe7739ed33355.jpg" x-year="2012" x-rating="0.0" group-title="牛牛资源网",新老娘舅 (2012)
 https://v7.gghijk.com/yyv7/202406/15/Ubg4P5iwVJ13/video/index.m3u8
-#EXTINF:-1 tvg-name="无敌财神！我觉醒了唯一隐藏职业第七季" tvg-logo="https://img.ukuapi88.com/upload/vod/20261207-1/03a21ea72372d4ebee6bfeadbea936c1.jpg" x-year="2026" x-rating="0.0" group-title="U酷",无敌财神！我觉醒了唯一隐藏职业第七季 (2026)
-https://ukzyvod3.ukubf5.com/share/tY4cQSje0z
-#EXTINF:-1 tvg-name="日落时分说爱你2" tvg-logo="https://www.mdzypic.com/upload/vod/20261116-1/0f91ad52656b9fec0ed597dd4c5f099c.png" x-year="2026" x-rating="0.0" group-title="魔都资源网",日落时分说爱你2 (2026)
-https://play.modujx17.com/20261116/CBJN3u2o/index.m3u8
-#EXTINF:-1 tvg-name="日落时分说爱你第二季" tvg-logo="https://www.imgzy360.com:7788/upload/vod/20261116-1/6aaa1e78ab990183ac995fff3710b95a.webp" x-year="2026" x-rating="0.0" group-title="360资源站",日落时分说爱你第二季 (2026)
-https://vod1.maowushi.com/20261116/h3P8QnxC/index.m3u8
-#EXTINF:-1 tvg-name="旧念终得相见" tvg-logo="https://img.ukuapi88.com/upload/vod/20261207-1/3656452d67ec80806593de9ea2f6e998.jpg" x-year="2026" x-rating="0.0" group-title="U酷",旧念终得相见 (2026)
-https://ukzyvod3.ukubf5.com/share/RmFzGi7ST8
-#EXTINF:-1 tvg-name="晚吹 - 空肚講宵夜" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/3da3020ad55ec1a59275588933f0e18c69b26d609badeac35401022c79964164.jpg" x-year="2019" x-rating="0.0" group-title="juliang",晚吹 - 空肚講宵夜 (2019)
-https://jimaoys90.com/public/playback/a8be1eb30f8acb82d7751c65363f997e/smart.m3u8
-#EXTINF:-1 tvg-name="普女逆袭_靠系统碾压万人迷女主" tvg-logo="https://img.ukuapi88.com/upload/vod/20261207-1/18a0ac01404e8999ed9468a1584f6726.jpg" x-year="2026" x-rating="0.0" group-title="U酷",普女逆袭_靠系统碾压万人迷女主 (2026)
-https://ukzyvod3.ukubf5.com/share/DVlpDgc4da
-#EXTINF:-1 tvg-name="有你的恋歌 第三季" tvg-logo="https://img.ukuapi88.com/upload/vod/20261012-1/e2e7e762d2b10a31a4db3c45e00036f6.jpg" x-year="2026" x-rating="0.0" group-title="U酷",有你的恋歌 第三季 (2026)
-https://ukzy.ukubf3.com/share/0ZvkDpDUia
-#EXTINF:-1 tvg-name="末世星主：一切从零开始第五季" tvg-logo="https://img.ukuapi88.com/upload/vod/20261207-1/69690f6b4466fcc4809c6e13209b8b09.jpg" x-year="2026" x-rating="0.0" group-title="U酷",末世星主：一切从零开始第五季 (2026)
-https://ukzyvod3.ukubf5.com/share/5ygiKtYyYp
-#EXTINF:-1 tvg-name="末日拆迁队" tvg-logo="https://img.ukuapi88.com/upload/vod/20261207-1/4e7e8e54a8492ecdcec84a4ba137c891.jpg" x-year="2026" x-rating="0.0" group-title="U酷",末日拆迁队 (2026)
-https://ukzyvod3.ukubf5.com/share/JAbfKxqV7w
-#EXTINF:-1 tvg-name="机灵小差役，我的徒弟是神君之女" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/ce0a6c25cdad9c3157c4b0da4836f340abb097421538f28fd1c28aa13520ee8b.jpg" x-year="2026" x-rating="0.0" group-title="juliang",机灵小差役，我的徒弟是神君之女 (2026)
-https://jimaoys88.com/public/playback/ab37c0416470bea3415bc0f57b77c001/smart.m3u8
-#EXTINF:-1 tvg-name="枪鸣情起" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/aec94cb8208148faea66a5641a3f56ec683ba585d555f60513658576018b380a.jpg" x-year="2026" x-rating="0.0" group-title="juliang",枪鸣情起 (2026)
-https://jimaoys94.com/public/playback/a09d1f60f3abc0b5305a9ab1ba801cdf/smart.m3u8
-#EXTINF:-1 tvg-name="枪鸣情起" tvg-logo="https://www.mdzypic.com/upload/vod/20261124-1/0a74869acc98b9e647b0320b18e7b21d.webp" x-year="2026–" x-rating="0.0" group-title="魔都资源网",枪鸣情起 (2026–)
-https://play.modujx17.com/20261124/SK5JHC5J/index.m3u8
-#EXTINF:-1 tvg-name="梦回青梅：我的竹马将军请接招" tvg-logo="https://img.ukuapi88.com/upload/vod/20261207-1/ca0dd18e122ae03097f0357ee7c09101.jpg" x-year="2026" x-rating="0.0" group-title="U酷",梦回青梅：我的竹马将军请接招 (2026)
-https://ukzyvod3.ukubf5.com/share/UFz9gtO1Pp
-#EXTINF:-1 tvg-name="欢乐集结号" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261208-1/f845395a8ba506e80fa47785c27561fe.jpg" x-year="2009" x-rating="0.0" group-title="牛牛资源网",欢乐集结号 (2009)
+#EXTINF:-1 tvg-name="无限副本：我们全员不正常第二季" tvg-logo="https://www.mdzypic.com/upload/vod/20261208-1/e161910fea528c671f2a5ce44425f2e8.jpg" x-year="2026" x-rating="0.0" group-title="魔都资源网",无限副本：我们全员不正常第二季 (2026)
+https://play.modujx17.com/20261207/rWMjBW8O/index.m3u8
+#EXTINF:-1 tvg-name="日落时分说爱你2" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261208-1/ff5f8d43bf3d38364ca87ee72fa05f63.jpg" x-year="2026" x-rating="0.0" group-title="牛牛资源网",日落时分说爱你2 (2026)
+https://v15.gghijk.com/yyv15/202611/16/4YYT8n0bWH27/video/index.m3u8
+#EXTINF:-1 tvg-name="时空爱戒" tvg-logo="https://tyyswimg3.com/upload/vod/20261208-1/ae9cb028c4bda754df6b3652381c83f3.jpg" x-year="2026" x-rating="0.0" group-title="天涯影视资源",时空爱戒 (2026)
+https://tyyszywvod2.com/videos/202610/07/6ac5c05877b38044701888ce/g36843/index.m3u8
+#EXTINF:-1 tvg-name="月光倾落，她成新欢" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/6e69441160c0df09bcf7d24bb8bb27e966e2ff928f20d70e1a09cf5bfd90e71d.jpg" x-year="2026" x-rating="0.0" group-title="juliang",月光倾落，她成新欢 (2026)
+https://jimaoys88.com/public/playback/eba51d7713e2efc3086ad1169d5d628f/smart.m3u8
+#EXTINF:-1 tvg-name="末世游戏入侵：女配坏一点怎么了第二季" tvg-logo="https://tu.iqiyizyimg.com/upload/vod/20261208-1/fa10feacb54faba017bc46b1b66cbb63.jpg" x-year="2026" x-rating="0.0" group-title="爱奇艺资源站",末世游戏入侵：女配坏一点怎么了第二季 (2026)
+https://play.ly166.com:65/videos/20261208/6b16e88906206cf1f5e24040/2f54ef/index.m3u8
+#EXTINF:-1 tvg-name="极光之下，与你相守第二季" tvg-logo="https://tu.iqiyizyimg.com/upload/vod/20261208-1/d8460fbc4ca2ab3e427fb8e98d681ac5.jpg" x-year="2026" x-rating="0.0" group-title="爱奇艺资源站",极光之下，与你相守第二季 (2026)
+https://play.ly166.com:65/videos/20261208/6b16ee60fc0502073598117f/9514eb/index.m3u8
+#EXTINF:-1 tvg-name="欢乐集结号" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261208-1/ba11fce5192657fe2b7a6b81187048cf.jpg" x-year="2009" x-rating="0.0" group-title="牛牛资源网",欢乐集结号 (2009)
 https://v6.gghijk.com/yyv6/202406/16/xFk80KzTQ212/video/index.m3u8
-#EXTINF:-1 tvg-name="流浪猫斯科蒂" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/0263172fb046692ae02d7f50cb4507496da514091cf9fc4812dd9d7f75d4d913.webp" x-year="2026" x-rating="0.0" group-title="juliang",流浪猫斯科蒂 (2026)
-https://jimaoys92.com/public/playback/9b2a6aae4d9593f64f46cd72f5c69a99/smart.m3u8
-#EXTINF:-1 tvg-name="游戏入侵：全职高手第九季" tvg-logo="https://img.ukuapi88.com/upload/vod/20261207-1/51992f33c30e6776bfe8488d54879576.webp" x-year="2026" x-rating="0.0" group-title="U酷",游戏入侵：全职高手第九季 (2026)
-https://ukzyvod3.ukubf5.com/share/3OwF04XYqP
-#EXTINF:-1 tvg-name="灵珠传：神妙奇珠" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/30c86ad14ac9a1facb36965c76521c59f2fe7dddd5b762da06995c6fa8d43588.jpg" x-year="2026" x-rating="0.0" group-title="juliang",灵珠传：神妙奇珠 (2026)
-https://jimaoys94.com/public/playback/b6eb8a9d8e6b88b66dd5bfc5c7d5b061/smart.m3u8
+#EXTINF:-1 tvg-name="欲望的陷阱" tvg-logo="https://tyyswimg3.com/upload/vod/20261208-1/77b0f539015d524566f5650f82c4ab05.jpg" x-year="2026" x-rating="0.0" group-title="天涯影视资源",欲望的陷阱 (2026)
+https://tyyszywvod2.com/videos/202608/11/6a7a98a1b86465f47d5c3fb0/6ce3b7/index.m3u8
+#EXTINF:-1 tvg-name="永夜之王" tvg-logo="https://tyyswimg3.com/upload/vod/20261208-1/3a4dd04245340c5d06c3759177f38369.jpg" x-year="2026" x-rating="0.0" group-title="天涯影视资源",永夜之王 (2026)
+https://tyyszywvod2.com/videos/202609/15/6aa8c00d1e5c4ff435ef29ac/03a7a5/index.m3u8
+#EXTINF:-1 tvg-name="法律与秩序：特殊受害者第二十八季" tvg-logo="https://tyyswimg3.com/upload/vod/20261208-1/695d6c6da1fde3b600cbb3e9f7dd1622.jpg" x-year="2026" x-rating="0.0" group-title="天涯影视资源",法律与秩序：特殊受害者第二十八季 (2026)
+https://tyyszywvod2.com/videos/202610/23/6adaf4d0314e3d44714973e5/c7648d/index.m3u8
+#EXTINF:-1 tvg-name="海岸花店" tvg-logo="https://img.ukuapi88.com/upload/vod/20261208-1/72f70abb4e63a8d3e2e7c1c6a3bc0604.webp" x-year="2025" x-rating="0.0" group-title="U酷",海岸花店 (2025)
+https://ukzy.ukubf8.com/share/k36RnZbj8x
+#EXTINF:-1 tvg-name="海岸花店 第2季" tvg-logo="https://img.ukuapi88.com/upload/vod/20261208-1/6f8bec17140a2de0e11a5eed67015707.webp" x-year="2026" x-rating="0.0" group-title="U酷",海岸花店 第2季 (2026)
+https://ukzy.ukubf8.com/share/QYFv00yHCn
 #EXTINF:-1 tvg-name="爱·回家之三代同糖" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/be954e45e01939252082989b032b9a57e3a361644e498c794dade5a6d1782b6f.webp" x-year="2026" x-rating="0.0" group-title="juliang",爱·回家之三代同糖 (2026)
 https://jimaoys94.com/public/playback/08a6070379d12d77eb9a8ee0944f3968/smart.m3u8
-#EXTINF:-1 tvg-name="爱·回家之三代同糖国语" tvg-logo="https://www.mdzypic.com/upload/vod/20260810-1/25efe2e88bb516e66da5118c7c2eedc1.webp" x-year="2026" x-rating="0.0" group-title="魔都资源网",爱·回家之三代同糖国语 (2026)
-https://play.modujx17.com/20260810/C8XbarlM/index.m3u8
-#EXTINF:-1 tvg-name="爱·回家之三代同糖粤语" tvg-logo="https://www.mdzypic.com/upload/vod/20260810-1/84bc864709c4cea7c519777f724f1dd6.webp" x-year="2026" x-rating="0.0" group-title="魔都资源网",爱·回家之三代同糖粤语 (2026)
-https://play.modujx17.com/20260810/WnbKtRif/index.m3u8
-#EXTINF:-1 tvg-name="爱侠降临" tvg-logo="https://tyyswimg3.com/upload/vod/20261207-1/0bc649519e72909ec2edbd7f789021bc.jpg" x-year="2026" x-rating="0.0" group-title="天涯影视资源",爱侠降临 (2026)
-https://tyyszywvod2.com/videos/202612/07/6b1646d8884f15f3963c19a3/ccdd86/index.m3u8
-#EXTINF:-1 tvg-name="爱情来了" tvg-logo="https://tyyswimg3.com/upload/vod/20261207-1/a810c420c6343edb2e2d107e9cf8f8ea.jpg" x-year="2026" x-rating="0.0" group-title="天涯影视资源",爱情来了 (2026)
-https://tyyszywvod2.com/videos/202607/26/6a656ea4ebb0a3f500b5a760/01df3a/index.m3u8
-#EXTINF:-1 tvg-name="爱情来了2026" tvg-logo="https://www.mdzypic.com/upload/vod/20260726-1/b6af47621000190a99974de9eda56cd1.webp" x-year="2026" x-rating="0.0" group-title="魔都资源网",爱情来了2026 (2026)
-https://play.modujx17.com/20260726/SSudopoD/index.m3u8
-#EXTINF:-1 tvg-name="爱的烙印" tvg-logo="https://tyyswimg3.com/upload/vod/20261207-1/0720b773b88033c4161384aabf14fd2b.jpg" x-year="2026" x-rating="0.0" group-title="天涯影视资源",爱的烙印 (2026)
-https://tyyszywvod2.com/videos/202611/09/6af14f89e85dabf3e5f89e7b/1b3gff/index.m3u8
-#EXTINF:-1 tvg-name="狂人日记" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/2203df34b3ce8f0297e3e498aa2bc1ffedefea812308ad2b18f4a1dfe6ba4a13.jpg" x-year="2026" x-rating="0.0" group-title="juliang",狂人日记 (2026)
-https://jimaoys96.com/public/playback/1a2f69bb7643be5d39a004589dfdfd60/smart.m3u8
-#EXTINF:-1 tvg-name="猪猪侠之竞速小英雄第十一季" tvg-logo="https://tyyswimg3.com/upload/vod/20261207-1/a164a898bbc84973e1b03e1ba1d12a49.jpg" x-year="2026" x-rating="0.0" group-title="天涯影视资源",猪猪侠之竞速小英雄第十一季 (2026)
-https://tyyszywvod2.com/videos/202612/04/6b123c82b86465f47d9297aa/250b2c/index.m3u8
-#EXTINF:-1 tvg-name="盲眼驭诡师" tvg-logo="https://tyyswimg3.com/upload/vod/20261207-1/f002b450704e31df61fdc8766c0bb3eb.jpg" x-year="2026" x-rating="0.0" group-title="天涯影视资源",盲眼驭诡师 (2026)
-https://tyyszywvod2.com/videos/202609/20/6aaf5a291e5c4ff435f231db/b2ed4b/index.m3u8
-#EXTINF:-1 tvg-name="碰撞搜查线" tvg-logo="https://empimage.slcache.com/metadata/artwork/tmdb/tv/226102/poster/92933a7302279237000180f4eebf47beacfafe3f02fd86520ebe5209c8532273.webp" x-year="2024" x-rating="0.0" group-title="juliang",碰撞搜查线 (2024)
-https://jimaoys94.com/public/playback/4547f4d8de5e814f6dcc2092955d5a2f/smart.m3u8
-#EXTINF:-1 tvg-name="神瞳辨真伪，解难护旁人" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261208-1/eb94a59a1109f311bf796cb597b59cfc.jpg" x-year="2026" x-rating="0.0" group-title="牛牛资源网",神瞳辨真伪，解难护旁人 (2026)
-https://v15.gghijk.com/yyv15/202612/07/iF5790eAVF21/video/index.m3u8
-#EXTINF:-1 tvg-name="穿书80年代：前夫夜夜翻墙求复婚第二季" tvg-logo="https://img.ukuapi88.com/upload/vod/20261207-1/1c48e579d27cfc30f8702f2095eabc36.jpg" x-year="2026" x-rating="0.0" group-title="U酷",穿书80年代：前夫夜夜翻墙求复婚第二季 (2026)
-https://ukzyvod3.ukubf5.com/share/QYpMRDwPBA
-#EXTINF:-1 tvg-name="穿成恶毒女配，反派亲亲不要跑" tvg-logo="https://img.ukuapi88.com/upload/vod/20261207-1/b825625264a38e4a78aa608556b91928.jpg" x-year="2026" x-rating="0.0" group-title="U酷",穿成恶毒女配，反派亲亲不要跑 (2026)
-https://ukzyvod3.ukubf5.com/share/7MP0PuHJSN
-#EXTINF:-1 tvg-name="笑探太平镇" tvg-logo="https://tyyswimg3.com/upload/vod/20261207-1/2decf22633cd0144324f974ffe6e6407.jpg" x-year="2026" x-rating="0.0" group-title="天涯影视资源",笑探太平镇 (2026)
-https://tyyszywvod2.com/videos/202611/28/6b0a8f62ed8ccc4491c1f64a/e950e9/index.m3u8
-#EXTINF:-1 tvg-name="第三调解室" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261207-1/c84d39527c88bf9323b6f8ccebc286a0.jpg" x-year="2011" x-rating="0.0" group-title="牛牛资源网",第三调解室 (2011)
+#EXTINF:-1 tvg-name="爱·回家之三代同糖粤语" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/0676ad49b8d9b1f94734615eade585501864ec29abf292d655f0fe7ff72ee1c4.webp" x-year="2026" x-rating="0.0" group-title="juliang",爱·回家之三代同糖粤语 (2026)
+https://jimaoys94.com/public/playback/86a333f6a01b4697c603644c43344d7c/smart.m3u8
+#EXTINF:-1 tvg-name="爱在第二十五小时" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/3bb8cb3ea82d39f407e495e5e308b2b9fabaed3f53c34976188f5c9e40c8c03c.jpg" x-year="2026" x-rating="0.0" group-title="juliang",爱在第二十五小时 (2026)
+https://jimaoys88.com/public/playback/bc9e535dd8ea1bd35aa8e613d5cb82f9/smart.m3u8
+#EXTINF:-1 tvg-name="爱情岛澳大利亚第八季" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261208-1/b875b3338c0b8b7a7737b1d6f9a97900.jpg" x-year="2026" x-rating="0.0" group-title="牛牛资源网",爱情岛澳大利亚第八季 (2026)
+https://v15.gghijk.com/yyv15/202611/25/6gSxbv25tu24/video/index.m3u8
+#EXTINF:-1 tvg-name="牢笼之网" tvg-logo="https://img.ukuapi88.com/upload/vod/20261208-1/74abc952b7f1112fde8e9001a3a494a7.jpg" x-year="2025" x-rating="0.0" group-title="U酷",牢笼之网 (2025)
+https://ukzyvod3.ukubf5.com/share/kCPnog8Q71
+#EXTINF:-1 tvg-name="狮城谜案" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261209-1/3ea0d6094634db9f1cebbf81f56fa359.jpg" x-year="2026" x-rating="0.0" group-title="牛牛资源网",狮城谜案 (2026)
+https://v15.gghijk.com/yyv15/202612/08/rhQDcwgPzg27/video/index.m3u8
+#EXTINF:-1 tvg-name="猎户夫君：山野相伴" tvg-logo="https://tu.iqiyizyimg.com/upload/vod/20261208-1/8558e84f621d340151ce8aa1e0ee7257.jpg" x-year="2026" x-rating="0.0" group-title="爱奇艺资源站",猎户夫君：山野相伴 (2026)
+https://play.ly166.com:65/videos/20261208/6b16e84906206cf1f5e17409/8g9fda/index.m3u8
+#EXTINF:-1 tvg-name="玄天归凡尘" tvg-logo="https://www.mdzypic.com/upload/vod/20261208-1/846c46142ab7f6808390982d8cc0856c.jpg" x-year="2026" x-rating="0.0" group-title="魔都资源网",玄天归凡尘 (2026)
+https://play.modujx17.com/20261207/Qc1Fp8bw/index.m3u8
+#EXTINF:-1 tvg-name="现在就出发 第四季" tvg-logo="https://img.ukuapi88.com/upload/vod/20261010-1/a06b5db4d6cf09e262cb3d2ace2abe72.jpg" x-year="2026" x-rating="0.0" group-title="U酷",现在就出发 第四季 (2026)
+https://ukzy.ukubf3.com/share/emNCpk8tFD
+#EXTINF:-1 tvg-name="用情" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/44531e38e8f63e538504e9f20180b5906caff610ca95d9eed5cce145a6127597.jpg" x-year="2026" x-rating="0.0" group-title="juliang",用情 (2026)
+https://jimaoys88.com/public/playback/4a629b0a27ffb4377d4d2bfb7448baea/smart.m3u8
+#EXTINF:-1 tvg-name="由你主动吻我吧" tvg-logo="https://tyyswimg3.com/upload/vod/20261208-1/51ffcaa2e7dda2abc6cee46a7c6225fd.jpg" x-year="2026" x-rating="0.0" group-title="天涯影视资源",由你主动吻我吧 (2026)
+https://tyyszywvod2.com/videos/202610/20/6ad6faecbdd83df3ec8b59e0/f6a7f8/index.m3u8
+#EXTINF:-1 tvg-name="破局，下山后锋芒初露" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/c4586362882a1e5c819f9e6f6128b8a0649d844d503e9c54c3ca890ceee58090.jpg" x-year="2026" x-rating="0.0" group-title="juliang",破局，下山后锋芒初露 (2026)
+https://jimaoys88.com/public/playback/007ab635ff0bba6175e640365078ef43/smart.m3u8
+#EXTINF:-1 tvg-name="碰撞搜查线 第二季" tvg-logo="https://img.ukuapi88.com/upload/vod/20261117-1/4c0e7f20e512e10dc3d4037e9a56bcd2.webp" x-year="2026" x-rating="0.0" group-title="U酷",碰撞搜查线 第二季 (2026)
+https://ukzy.ukubf8.com/share/Z4TbLIUlzx
+#EXTINF:-1 tvg-name="碰撞搜查线第二季" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261209-1/16322cc99f59a5167bd7bc3c7c204ada.jpg" x-year="2026" x-rating="0.0" group-title="牛牛资源网",碰撞搜查线第二季 (2026)
+https://v15.gghijk.com/yyv15/202611/16/GqNcvf4XVa27/video/index.m3u8
+#EXTINF:-1 tvg-name="神瞳辨真伪，解难护旁人" tvg-logo="https://tu.iqiyizyimg.com/upload/vod/20261208-1/8122435513dc53438b5dc01557310dac.jpg" x-year="2026" x-rating="0.0" group-title="爱奇艺资源站",神瞳辨真伪，解难护旁人 (2026)
+https://play.ly166.com:65/videos/20261208/6b16e54106206cf1f5da5b54/gec465/index.m3u8
+#EXTINF:-1 tvg-name="秀女攻略" tvg-logo="https://www.mdzypic.com/upload/vod/20261208-1/a96a87d1cfa22669394c765c536b9864.jpg" x-year="2026" x-rating="0.0" group-title="魔都资源网",秀女攻略 (2026)
+https://play.modujx17.com/20261207/t2XvMhMg/index.m3u8
+#EXTINF:-1 tvg-name="秘密战士" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261208-1/60263273347fb3f109b975f2d7a2cc64.jpg" x-year="2026" x-rating="0.0" group-title="牛牛资源网",秘密战士 (2026)
+https://v15.gghijk.com/yyv15/202612/08/y95iKzLSTW19/video/index.m3u8
+#EXTINF:-1 tvg-name="站在外科之巅，我是急诊摸鱼王第七季" tvg-logo="https://www.mdzypic.com/upload/vod/20261208-1/0e62375b83f39713dfe232edff207683.jpg" x-year="2026" x-rating="0.0" group-title="魔都资源网",站在外科之巅，我是急诊摸鱼王第七季 (2026)
+https://play.modujx17.com/20261207/DqLAqutf/index.m3u8
+#EXTINF:-1 tvg-name="笑探太平镇" tvg-logo="https://www.imgzy360.com:7788/upload/vod/20261128-1/e98383a7ea277becffe693b399e5bce7.jpg" x-year="2026" x-rating="0.0" group-title="360资源站",笑探太平镇 (2026)
+https://vod1.maowushi.com/20261128/ImAphGlf/index.m3u8
+#EXTINF:-1 tvg-name="第三调解室" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261208-1/cecf6229eb031b2dcf6b6923ff78c841.jpg" x-year="2011" x-rating="0.0" group-title="牛牛资源网",第三调解室 (2011)
 https://v14.gghijk.com/yyv14/202508/03/ifiWZc4MRC21/video/index.m3u8
-#EXTINF:-1 tvg-name="笹枕" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261208-1/4429842b9be022d8f0a736b43daff532.jpg" x-year="2026" x-rating="0.0" group-title="牛牛资源网",笹枕 (2026)
-https://v15.gghijk.com/yyv15/202612/07/NRApifpSzB23/video/index.m3u8
-#EXTINF:-1 tvg-name="艺术警探第二季" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261207-1/a8fad7edc9ffaa283259f8d15c3edf67.jpg" x-year="2026" x-rating="0.0" group-title="牛牛资源网",艺术警探第二季 (2026)
-https://v15.gghijk.com/yyv15/202612/07/BduXJ64cb527/video/index.m3u8
-#EXTINF:-1 tvg-name="芝芝与顾淮旭" tvg-logo="https://img.ukuapi88.com/upload/vod/20261207-1/c2128c0185ed01f61359b5fcc8d0f2e1.jpg" x-year="2026" x-rating="0.0" group-title="U酷",芝芝与顾淮旭 (2026)
-https://ukzyvod3.ukubf5.com/share/FcJ1mKg1BD
-#EXTINF:-1 tvg-name="花朵盛开" tvg-logo="https://www.mdzypic.com/upload/vod/20261002-1/d4b1eac039fae41714c3da1499ddaf2d.webp" x-year="2026" x-rating="0.0" group-title="魔都资源网",花朵盛开 (2026)
-https://play.modujx17.com/20261002/0R6A3X7z/index.m3u8
-#EXTINF:-1 tvg-name="苍蓝传承" tvg-logo="https://www.mdzypic.com/upload/vod/20261104-1/652fdc9fe64ff54ca8b0d445fe3933be.webp" x-year="2027" x-rating="0.0" group-title="魔都资源网",苍蓝传承 (2027)
-https://play.modujx17.com/20261104/x0LbKWop/index.m3u8
-#EXTINF:-1 tvg-name="苍蓝传承" tvg-logo="https://www.imgzy360.com:7788/upload/vod/20261107-1/5e830df5aab699bff4ecaf05fafb3182.webp" x-year="2026" x-rating="0.0" group-title="360资源站",苍蓝传承 (2026)
-https://vod1.maowushi.com/20261104/feDn5wRW/index.m3u8
-#EXTINF:-1 tvg-name="萤火照夜：病弱夫君倾心待我" tvg-logo="https://www.mdzypic.com/upload/vod/20261207-1/e927fc8b1521f372faed69d4bbb782e5.jpg" x-year="2026" x-rating="0.0" group-title="魔都资源网",萤火照夜：病弱夫君倾心待我 (2026)
-https://play.modujx17.com/20261206/njfIiaXp/index.m3u8
-#EXTINF:-1 tvg-name="蜡笔小新2026" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/47e672baeaaf86ac0993922d6a114ac94bcec2c1bfc36a97a503728e8c23b528.webp" x-year="1992" x-rating="0.0" group-title="juliang",蜡笔小新2026 (1992)
-https://jimaoys92.com/public/playback/f92e413e00e4b52b68939cd132989f62/smart.m3u8
-#EXTINF:-1 tvg-name="装备我最强" tvg-logo="https://www.mdzypic.com/upload/vod/20261015-1/c15038b402eb9beb2e1a5b59d79445ee.webp" x-year="2026" x-rating="0.0" group-title="魔都资源网",装备我最强 (2026)
-https://play.modujx17.com/20261015/LPc90JQR/index.m3u8
-#EXTINF:-1 tvg-name="装失忆后我变成了保姆" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/922ee07d78cfb233da8987a524ffd22030226c1a930cc7a6f4cd56d6298107cb.jpg" x-year="2026" x-rating="0.0" group-title="juliang",装失忆后我变成了保姆 (2026)
-https://jimaoys88.com/public/playback/6bfe210231de4afbc427095088183b4e/smart.m3u8
-#EXTINF:-1 tvg-name="诡潮纪元录" tvg-logo="https://img.ukuapi88.com/upload/vod/20261207-1/1c6b7929b3b489465cb85a0c6e31c8b6.jpg" x-year="2026" x-rating="0.0" group-title="U酷",诡潮纪元录 (2026)
-https://ukzyvod3.ukubf5.com/share/r8ghNWc2Rx
-#EXTINF:-1 tvg-name="诸天万界游：开局大圣求我加好友" tvg-logo="https://img.ukuapi88.com/upload/vod/20261119-1/d6188f8aa7068dad1478f301639a84ca.jpg" x-year="2026" x-rating="0.0" group-title="U酷",诸天万界游：开局大圣求我加好友 (2026)
-https://ukzy.ukubf3.com/share/F49Ifq5Rx3
-#EXTINF:-1 tvg-name="谁都不能欺我女儿" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261208-1/774e5f2fc5487231223960dcc6ed9ee5.jpg" x-year="2026" x-rating="0.0" group-title="牛牛资源网",谁都不能欺我女儿 (2026)
-https://v15.gghijk.com/yyv15/202612/07/NEZdyTMVwA22/video/index.m3u8
-#EXTINF:-1 tvg-name="豆腐妈妈" tvg-logo="https://empimage.slcache.com/metadata/artwork/tmdb/tv/312824/poster/2263a078e37378021942e566ff194b94ce1690009cbb71ef76e15462a9ffd0c1.webp" x-year="2025" x-rating="0.0" group-title="juliang",豆腐妈妈 (2025)
-https://jimaoys94.com/public/playback/7357b286864b4bb156dbd80cde075cd3/smart.m3u8
-#EXTINF:-1 tvg-name="软萌助攻之大佬盯上她的崽" tvg-logo="https://img.ukuapi88.com/upload/vod/20261207-1/f884fd3a4b1aed7196822273a82029d5.jpg" x-year="2026" x-rating="0.0" group-title="U酷",软萌助攻之大佬盯上她的崽 (2026)
-https://ukzyvod3.ukubf5.com/share/iJb8YG9ZdE
-#EXTINF:-1 tvg-name="逆生6魏家逆子成首辅紫衣居首" tvg-logo="https://img.ukuapi88.com/upload/vod/20261207-1/a82512645d686f64d8c65aa4ed28a177.jpg" x-year="2026" x-rating="0.0" group-title="U酷",逆生6魏家逆子成首辅紫衣居首 (2026)
-https://ukzyvod3.ukubf5.com/share/hX0A8ghjce
-#EXTINF:-1 tvg-name="逆鳞为聘神嗣入怀" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/a209fceffe2fc5332ea6b7c140c2139c233f52dd5ebe0f5db36f0a40e9958e22.jpg" x-year="2026" x-rating="0.0" group-title="juliang",逆鳞为聘神嗣入怀 (2026)
-https://jimaoys88.com/public/playback/3fb0e2dde61830a54741cdff66f74043/smart.m3u8
-#EXTINF:-1 tvg-name="重启人生之潜龙出渊" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/964ff6521aef652b9d260b5136cc03c247606153ee7ea600e4ba01a503d443a0.jpg" x-year="2026" x-rating="0.0" group-title="juliang",重启人生之潜龙出渊 (2026)
-https://jimaoys88.com/public/playback/8270c5397f4f88ccce11139f590fa8aa/smart.m3u8
-#EXTINF:-1 tvg-name="重生后我抱着老公大腿不撒手" tvg-logo="https://img.ukuapi88.com/upload/vod/20261207-1/8f1a42648c30ad87c3d097e9d2b7b66a.jpg" x-year="2026" x-rating="0.0" group-title="U酷",重生后我抱着老公大腿不撒手 (2026)
-https://ukzyvod3.ukubf5.com/share/QiPR297aAp
-#EXTINF:-1 tvg-name="重生星际，我靠炼制采集致富" tvg-logo="https://img.ukuapi88.com/upload/vod/20261207-1/ad7ea13f212662221b1d721b6fa7a3df.jpg" x-year="2026" x-rating="0.0" group-title="U酷",重生星际，我靠炼制采集致富 (2026)
-https://ukzyvod3.ukubf5.com/share/15fIz6zXkA
-#EXTINF:-1 tvg-name="针线缘" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/0322c40455c870d685085466cacf4f863683802ce149d2c967be57546c750438.webp" x-year="2026" x-rating="0.0" group-title="juliang",针线缘 (2026)
-https://jimaoys94.com/public/playback/7154d72330472caf3f3478a0369a7e92/smart.m3u8
-#EXTINF:-1 tvg-name="镀金时代 第四季" tvg-logo="https://img.ukuapi88.com/upload/vod/20261102-1/409ed1fd803ae355f7d496e5d7dd0529.webp" x-year="2026" x-rating="0.0" group-title="U酷",镀金时代 第四季 (2026)
-https://ukzy.ukubf8.com/share/GMnu4TZFTG
-#EXTINF:-1 tvg-name="隐于道天宗，解旧缘换修为" tvg-logo="https://www.mdzypic.com/upload/vod/20261207-1/e528393354134aec88d76d0527c25f8b.jpg" x-year="2026" x-rating="0.0" group-title="魔都资源网",隐于道天宗，解旧缘换修为 (2026)
-https://play.modujx17.com/20261206/blAnEEOW/index.m3u8
-#EXTINF:-1 tvg-name="雨夜入局，她从利刃到执棋人" tvg-logo="https://www.mdzypic.com/upload/vod/20261207-1/9f54b197dbfb7ea040e70081304a2622.jpg" x-year="2026" x-rating="0.0" group-title="魔都资源网",雨夜入局，她从利刃到执棋人 (2026)
-https://play.modujx17.com/20261206/yhbdGmL4/index.m3u8
-#EXTINF:-1 tvg-name="雾醉今也第一季" tvg-logo="https://img.ukuapi88.com/upload/vod/20261207-1/e2d828d5845463b5b2675d5e28453e94.jpg" x-year="2026" x-rating="0.0" group-title="U酷",雾醉今也第一季 (2026)
-https://ukzyvod3.ukubf5.com/share/2Gbkj07lus
-#EXTINF:-1 tvg-name="青之芦苇 第二季" tvg-logo="https://img.ukuapi88.com/upload/vod/20261006-1/9e6119831937a40700ff2ab30baa80ad.webp" x-year="2026" x-rating="0.0" group-title="U酷",青之芦苇 第二季 (2026)
-https://ukzy.ukubf3.com/share/lw2noVJG30
-#EXTINF:-1 tvg-name="飞越生命：灵魂重燃" tvg-logo="https://tyyswimg3.com/upload/vod/20261207-1/e608ad4e02307bdc2e5043d915e3dd07.jpg" x-year="2026" x-rating="0.0" group-title="天涯影视资源",飞越生命：灵魂重燃 (2026)
-https://tyyszywvod2.com/videos/202612/07/6b16468b884f15f3963c19a1/9ea512/index.m3u8
-#EXTINF:-1 tvg-name="饰物书阁" tvg-logo="https://tyyswimg3.com/upload/vod/20261207-1/993624450fbcd67d89934db233ba8f74.jpg" x-year="2026" x-rating="0.0" group-title="天涯影视资源",饰物书阁 (2026)
-https://tyyszywvod2.com/videos/202612/07/6b164725884f15f3963c19a5/debg29/index.m3u8
-#EXTINF:-1 tvg-name="驯养守则" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261207-1/a106c632ec6b6fffd13f533350e59aaa.jpg" x-year="2026" x-rating="0.0" group-title="牛牛资源网",驯养守则 (2026)
-https://v13.gghijk.com/yyv13/202611/01/LwKF6xb25Y27/video/index.m3u8
-#EXTINF:-1 tvg-name="骤雨2026" tvg-logo="https://www.mdzypic.com/upload/vod/20261019-1/c1dc19dc6a0c39815a79787bdf7142e8.webp" x-year="2026" x-rating="0.0" group-title="魔都资源网",骤雨2026 (2026)
-https://play.modujx17.com/20261019/9caP8nTL/index.m3u8
-#EXTINF:-1 tvg-name="高危禁药 我却越喝越强" tvg-logo="https://img.ukuapi88.com/upload/vod/20261022-1/88565c9411df2baf1dce7735e7cd97e2.jpg" x-year="2026" x-rating="0.0" group-title="U酷",高危禁药 我却越喝越强 (2026)
-https://ukzy.ukubf3.com/share/Fb85k1zKJ7
-#EXTINF:-1 tvg-name="高威湾谋杀案" tvg-logo="https://www.mdzypic.com/upload/vod/20261110-1/e24376790654b60d181c9a0b926a3d24.webp" x-year="2026–" x-rating="0.0" group-title="魔都资源网",高威湾谋杀案 (2026–)
-https://play.modujx17.com/20261110/49JtVFeO/index.m3u8
-#EXTINF:-1 tvg-name="高武：我的雷系异能无上限(第二季)" tvg-logo="https://img.ukuapi88.com/upload/vod/20261207-1/8f2e2cce9de584e8177f58e3b482003c.jpg" x-year="2026" x-rating="0.0" group-title="U酷",高武：我的雷系异能无上限(第二季) (2026)
-https://ukzyvod3.ukubf5.com/share/BD1OlnzMfj
-#EXTINF:-1 tvg-name="鬼屋欢乐送" tvg-logo="https://empimage.slcache.com/metadata/artwork/tmdb/tv/126027/poster/2f73aa46f77686a9d19dfa82736895e92b239b7cd27ba3d83ca5d319ecb9ea8f.webp" x-year="2021" x-rating="0.0" group-title="juliang",鬼屋欢乐送 (2021)
-https://jimaoys94.com/public/playback/a8c7e7f89fc8b8ac3f32f562097525ef/smart.m3u8
-#EXTINF:-1 tvg-name="鬼屋欢乐送第五季" tvg-logo="https://www.mdzypic.com/upload/vod/20261207-1/b0f2fd9e702acbfec61c107957394072.jpg" x-year="2025" x-rating="0.0" group-title="魔都资源网",鬼屋欢乐送第五季 (2025)
-https://play.modujx17.com/20261207/pqgdSyql/index.m3u8
-#EXTINF:-1 tvg-name="鬼屋欢乐送美版第五季" tvg-logo="https://www.imgzy360.com:7788/upload/vod/20261207-1/c0da240e97bb71af65d531a5863fae32.jpg" x-year="2026" x-rating="0.0" group-title="360资源站",鬼屋欢乐送美版第五季 (2026)
-https://vod1.maowushi.com/20261207/uIABE40C/index.m3u8
-#EXTINF:-1 tvg-name="鬼屋欢乐送（美版）" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/2448554b91e38d2367b25b5e206c2bc53e5fbc0c5cd7adf28ff1e67e3f737149.jpg" x-year="未知" x-rating="0.0" group-title="juliang",鬼屋欢乐送（美版）
-https://jimaoys94.com/public/playback/80e2e01b58859f2c7759d17dfaf3e3a7/smart.m3u8
-#EXTINF:-1 tvg-name="黑暗召唤师在地下恋爱中" tvg-logo="https://www.mdzypic.com/upload/vod/20261015-1/eea4d2e7881f25946dfaa03a1d0fabc3.webp" x-year="2026" x-rating="0.0" group-title="魔都资源网",黑暗召唤师在地下恋爱中 (2026)
-https://play.modujx17.com/20261015/Jknr1Y8S/index.m3u8
+#EXTINF:-1 tvg-name="系统逼他不爱我第三季" tvg-logo="https://img.ukuapi88.com/upload/vod/20261208-1/487c97143d89a0d1ca950f6411fcc422.webp" x-year="2026" x-rating="0.0" group-title="U酷",系统逼他不爱我第三季 (2026)
+https://ukzyvod3.ukubf5.com/share/YQ49zoSDGr
+#EXTINF:-1 tvg-name="绑架游戏" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/55e5fe7f04b206b0feb778ce3d1781b22e9d1d180d66c4242b85c5546ae18217.webp" x-year="2026" x-rating="0.0" group-title="juliang",绑架游戏 (2026)
+https://jimaoys94.com/public/playback/6bd96fbb990da8c5b4387077401c2d53/smart.m3u8
+#EXTINF:-1 tvg-name="绑架游戏" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261208-1/18366aef104a845a7cb7dd36b3a44036.jpg" x-year="2024" x-rating="0.0" group-title="牛牛资源网",绑架游戏 (2024)
+https://v4.gghijk.com/yyv4/202406/10/jwsuyJ0afU4/video/index.m3u8
+#EXTINF:-1 tvg-name="绑架游戏2026" tvg-logo="https://www.mdzypic.com/upload/vod/20261006-1/9a26115e77fc79c6f929da5708886c60.webp" x-year="2026–" x-rating="0.0" group-title="魔都资源网",绑架游戏2026 (2026–)
+https://play.modujx17.com/20261006/fcZuvb3I/index.m3u8
+#EXTINF:-1 tvg-name="翰墨相伴少年行" tvg-logo="https://tu.iqiyizyimg.com/upload/vod/20261208-1/f03ed036ca18314853b8fa2fd38adf76.jpg" x-year="2026" x-rating="0.0" group-title="爱奇艺资源站",翰墨相伴少年行 (2026)
+https://play.ly166.com:65/videos/20261208/6b16f2a3fc05020735a2109d/edbb1b/index.m3u8
+#EXTINF:-1 tvg-name="联邦调查局 第九季" tvg-logo="https://img.ukuapi88.com/upload/vod/20261007-1/c24f7d82e9e83a55a5f95cf0bd2f5e03.webp" x-year="2026" x-rating="0.0" group-title="U酷",联邦调查局 第九季 (2026)
+https://ukzy.ukubf8.com/share/uWpNyNAo1v
+#EXTINF:-1 tvg-name="花痴嫡女，带四崽炸了京城第三季" tvg-logo="https://img.ukuapi88.com/upload/vod/20261208-1/3cbda6258dd2eabbe43a483136202185.jpg" x-year="2026" x-rating="0.0" group-title="U酷",花痴嫡女，带四崽炸了京城第三季 (2026)
+https://ukzyvod3.ukubf5.com/share/ztsb9k1VDs
+#EXTINF:-1 tvg-name="苗寨秘事—1935" tvg-logo="https://img.ukuapi88.com/upload/vod/20261208-1/c5c15cd6ebff350c01c0c6faad0287fb.jpg" x-year="2026" x-rating="0.0" group-title="U酷",苗寨秘事—1935 (2026)
+https://ukzyvod3.ukubf5.com/share/M0QP7897IJ
+#EXTINF:-1 tvg-name="荒野丛林2026" tvg-logo="https://img.ukuapi88.com/upload/vod/20261208-1/fe6208652fecc6a9e05e0c286677bab5.jpg" x-year="2026" x-rating="0.0" group-title="U酷",荒野丛林2026 (2026)
+https://ukzyvod3.ukubf5.com/share/Rcf7lXp62n
+#EXTINF:-1 tvg-name="荒野客栈，客人全是超级国宝" tvg-logo="https://tu.iqiyizyimg.com/upload/vod/20261208-1/ba92b2349835842f6016a8f4fa2911bf.jpg" x-year="2026" x-rating="0.0" group-title="爱奇艺资源站",荒野客栈，客人全是超级国宝 (2026)
+https://play.ly166.com:65/videos/20261208/6b16f04bfc050207359c7ff6/7a654b/index.m3u8
+#EXTINF:-1 tvg-name="蒙面歌王：黄金面具" tvg-logo="https://www.imgzy360.com:7788/upload/vod/20261208-1/f4be9dcaf434ce127a260d2a94a63784.jpg" x-year="2026" x-rating="0.0" group-title="360资源站",蒙面歌王：黄金面具 (2026)
+https://vod1.maowushi.com/20261208/IFdFmhSu/index.m3u8
+#EXTINF:-1 tvg-name="被流放的开挂魔术师讴歌随心所欲第二人生" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261209-1/7213d44bc8526b8070bd55a32e28f675.jpg" x-year="2026" x-rating="0.0" group-title="牛牛资源网",被流放的开挂魔术师讴歌随心所欲第二人生 (2026)
+https://v14.gghijk.com/yyv14/202610/06/uHBUgZb1G527/video/index.m3u8
+#EXTINF:-1 tvg-name="装失忆后我变成了保姆" tvg-logo="https://www.mdzypic.com/upload/vod/20261208-1/f5fa015ad4ac0f94a8d842cdf86b191d.jpg" x-year="2026" x-rating="0.0" group-title="魔都资源网",装失忆后我变成了保姆 (2026)
+https://play.modujx17.com/20261207/BbLKH2bn/index.m3u8
+#EXTINF:-1 tvg-name="规则怪谈：他们说我有多重人格" tvg-logo="https://tu.iqiyizyimg.com/upload/vod/20261208-1/ce27f32d0e6a474d75c36c35c5a21565.jpg" x-year="2026" x-rating="0.0" group-title="爱奇艺资源站",规则怪谈：他们说我有多重人格 (2026)
+https://play.ly166.com:65/videos/20261208/6b16ef1d06206cf1f5f2b790/a8f9a8/index.m3u8
+#EXTINF:-1 tvg-name="诡异入侵：颜值即规则" tvg-logo="https://tu.iqiyizyimg.com/upload/vod/20261208-1/4b1deb55d22e04f47db2edc19e1c709d.jpg" x-year="2026" x-rating="0.0" group-title="爱奇艺资源站",诡异入侵：颜值即规则 (2026)
+https://play.ly166.com:65/videos/20261208/6b16f100fc050207359df23c/cc595d/index.m3u8
+#EXTINF:-1 tvg-name="诸天为役：处决者001号（别惹那个拿黑镰的大佬）第二季" tvg-logo="https://www.mdzypic.com/upload/vod/20261208-1/d09b64e9ac6f85e4c0af7da147746921.jpg" x-year="2026" x-rating="0.0" group-title="魔都资源网",诸天为役：处决者001号（别惹那个拿黑镰的大佬）第二季 (2026)
+https://play.modujx17.com/20261207/LTOmAd1b/index.m3u8
+#EXTINF:-1 tvg-name="豆巴" tvg-logo="https://img.ukuapi88.com/upload/vod/20261208-1/0300a81a6f6e95e2f39c68138d21204e.jpg" x-year="2026" x-rating="0.0" group-title="U酷",豆巴 (2026)
+https://ukzyvod3.ukubf5.com/share/9J3CtobHk4
+#EXTINF:-1 tvg-name="超巡！超条前辈" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261209-1/09d2f95762a5288b21278cd587c511e5.jpg" x-year="2026" x-rating="0.0" group-title="牛牛资源网",超巡！超条前辈 (2026)
+https://v14.gghijk.com/yyv14/202610/06/MMPJF1f2Fs27/video/index.m3u8
+#EXTINF:-1 tvg-name="转生成哥布林有问题吗？" tvg-logo="https://img.ukuapi88.com/upload/vod/20261006-1/52cca4fa502f10a24bfc8827edaf4f26.webp" x-year="2026" x-rating="0.0" group-title="U酷",转生成哥布林有问题吗？ (2026)
+https://ukzy.ukubf3.com/share/Jj2UOSoyTJ
+#EXTINF:-1 tvg-name="这个男人出世即无敌" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/d1dc91b2a31f569351943ea94a5d9167cf8a98dc9f6c8c2bd32de52bbdcd457a.jpg" x-year="2026" x-rating="0.0" group-title="juliang",这个男人出世即无敌 (2026)
+https://jimaoys88.com/public/playback/757fcaa49d7a04b78ece06ceb0682ff0/smart.m3u8
+#EXTINF:-1 tvg-name="逃婚当天，我捡的病秧子竟是前朝皇子第二季" tvg-logo="https://img.ukuapi88.com/upload/vod/20261208-1/d9eae7e60dd127f2c878d92e9be2e2eb.jpg" x-year="2026" x-rating="0.0" group-title="U酷",逃婚当天，我捡的病秧子竟是前朝皇子第二季 (2026)
+https://ukzyvod3.ukubf5.com/share/vHrRdzdqsh
+#EXTINF:-1 tvg-name="遮天动画版" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261208-1/db0deb94ede925135676fce409f4161b.jpg" x-year="2023" x-rating="0.0" group-title="牛牛资源网",遮天动画版 (2023)
+https://v6.gghijk.com/yyv6/202309/06/fR5aMFz9XL1/video/index.m3u8
+#EXTINF:-1 tvg-name="邬秘书的时间管理" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261209-1/6957ff914fa485aa8bf70d7b5820581d.jpg" x-year="2026" x-rating="0.0" group-title="牛牛资源网",邬秘书的时间管理 (2026)
+https://v15.gghijk.com/yyv15/202612/08/xnbJbJcuyy23/video/index.m3u8
+#EXTINF:-1 tvg-name="采药换米，灶前烟火暖山家" tvg-logo="https://tu.iqiyizyimg.com/upload/vod/20261208-1/5a70ff872ee87df8c0c8002baa627851.jpg" x-year="2026" x-rating="0.0" group-title="爱奇艺资源站",采药换米，灶前烟火暖山家 (2026)
+https://play.ly166.com:65/videos/20261208/6b16e85306206cf1f5e19e20/4cf38c/index.m3u8
+#EXTINF:-1 tvg-name="重启人生之潜龙出渊" tvg-logo="https://www.mdzypic.com/upload/vod/20261208-1/df51cc8d6c5727fccea1e1de19697e0f.jpg" x-year="2026" x-rating="0.0" group-title="魔都资源网",重启人生之潜龙出渊 (2026)
+https://play.modujx17.com/20261207/4nTZsYfn/index.m3u8
+#EXTINF:-1 tvg-name="金牌调解" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261209-1/3e9c556fca61f709015144b7aad2088d.jpg" x-year="2011" x-rating="0.0" group-title="牛牛资源网",金牌调解 (2011)
+https://v14.gghijk.com/yyv14/202602/10/P1cDuYiYZu27/video/index.m3u8
+#EXTINF:-1 tvg-name="针线缘" tvg-logo="https://www.mdzypic.com/upload/vod/20261017-1/6667fc69fbf398780ca310f540fcf186.webp" x-year="2026" x-rating="0.0" group-title="魔都资源网",针线缘 (2026)
+https://play.modujx17.com/20261016/XedLD3n9/index.m3u8
+#EXTINF:-1 tvg-name="长夜昭明" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/56766ae97d84acc8deb50785275dc8c99faa1cef6a05fa443412a839994ffd1c.jpg" x-year="2026" x-rating="0.0" group-title="juliang",长夜昭明 (2026)
+https://jimaoys88.com/public/playback/0d707a7fa33bc52620358ed2ee4f6718/smart.m3u8
+#EXTINF:-1 tvg-name="长夜漫漫路迢迢" tvg-logo="https://www.mdzypic.com/upload/vod/20261208-1/93e1ecf47c51d66e34ad1dc402df302e.webp" x-year="2026" x-rating="0.0" group-title="魔都资源网",长夜漫漫路迢迢 (2026)
+https://play.modujx17.com/20261208/j7uHDmSE/index.m3u8
+#EXTINF:-1 tvg-name="长夜漫漫路迢迢" tvg-logo="https://tu.iqiyizyimg.com/upload/vod/20261209-1/062f25b7fcee7e164f90c442c8da0578.webp" x-year="2025" x-rating="0.0" group-title="爱奇艺资源站",长夜漫漫路迢迢 (2025)
+https://play.ly166.com:65/videos/20261208/6b18136a06206cf1f5b0dfa7/77d70a/index.m3u8
+#EXTINF:-1 tvg-name="陆小姐高调离职，全公司都慌了" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/b9084a4f9097d3cabf4f67cd1f646b9a992cd4d982712530ff0e7a6bdc401156.jpg" x-year="2026" x-rating="0.0" group-title="juliang",陆小姐高调离职，全公司都慌了 (2026)
+https://jimaoys88.com/public/playback/3bbd061f0853ffac76c779d90fda1a6e/smart.m3u8
+#EXTINF:-1 tvg-name="雷吉·丁金斯的兴衰" tvg-logo="https://empimage.slcache.com/metadata/artwork/tmdb/tv/291334/poster/11c3ea5afd2ae4b688bd26366ddb6f8a5ac438d584725527f2264f89c3d9f25c.webp" x-year="2026" x-rating="0.0" group-title="juliang",雷吉·丁金斯的兴衰 (2026)
+https://jimaoys94.com/public/playback/f3de57a64a93a086cf2e29595d8d0687/smart.m3u8
+#EXTINF:-1 tvg-name="雷吉·丁金斯的兴衰 第二季" tvg-logo="https://img.ukuapi88.com/upload/vod/20261104-1/d6c463836406738cb97e5a9605ab4987.webp" x-year="2026" x-rating="0.0" group-title="U酷",雷吉·丁金斯的兴衰 第二季 (2026)
+https://ukzy.ukubf8.com/share/Jx1hL2fLd0
+#EXTINF:-1 tvg-name="雷吉·丁金斯的兴衰第二季" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261208-1/52da673bded5c2674e73bcd839b873e9.jpg" x-year="2026" x-rating="0.0" group-title="牛牛资源网",雷吉·丁金斯的兴衰第二季 (2026)
+https://v15.gghijk.com/yyv15/202611/03/FD1ztNETre27/video/index.m3u8
+#EXTINF:-1 tvg-name="青与碧" tvg-logo="https://www.imgzy360.com:7788/upload/vod/20261006-1/f43d32e3672a99b54b2d5c5c0ca5a73e.webp" x-year="2026" x-rating="0.0" group-title="360资源站",青与碧 (2026)
+https://vod1.maowushi.com/20261006/YDLVW9pj/index.m3u8
+#EXTINF:-1 tvg-name="青芜不争宠，皇叔来兜底" tvg-logo="https://img.ukuapi88.com/upload/vod/20261208-1/242cdd44444b56d3696f8e4a7577f45b.jpg" x-year="2026" x-rating="0.0" group-title="U酷",青芜不争宠，皇叔来兜底 (2026)
+https://ukzyvod3.ukubf5.com/share/CJuBETfoqx
+#EXTINF:-1 tvg-name="音乐缘计划" tvg-logo="https://empimage.slcache.com/metadata/artwork/tmdb/tv/261394/poster/f6efc31cda5f74a2f74afb7d889d8a87083b795e1af740312ecc9a390c52fb75.webp" x-year="2024" x-rating="0.0" group-title="juliang",音乐缘计划 (2024)
+https://jimaoys90.com/public/playback/3dd781ef29697dcb591898e975c8e838/smart.m3u8
+#EXTINF:-1 tvg-name="音乐缘计划3" tvg-logo="https://pic.niuniuzy.info/upload/vod/20261208-1/0b7dfa645cf65d3db17c314b1bc23a8a.jpg" x-year="2026" x-rating="0.0" group-title="牛牛资源网",音乐缘计划3 (2026)
+https://v14.gghijk.com/yyv14/202611/06/E1GPRjRSsv27/video/index.m3u8
+#EXTINF:-1 tvg-name="音乐缘计划第三季" tvg-logo="https://www.imgzy360.com:7788/upload/vod/20261030-1/9c557a56bb2f2394a48ced04a256c25b.webp" x-year="2026" x-rating="0.0" group-title="360资源站",音乐缘计划第三季 (2026)
+https://vod1.maowushi.com/20261030/gUiqvGmX/index.m3u8
+#EXTINF:-1 tvg-name="顾先生的天降小萌妻" tvg-logo="https://empimage.slcache.com/metadata/artwork/source/poster/0d6063701c0fe95d23a34e845adfc8e2536ce4172cfb6cfd7d4123622324fec4.jpg" x-year="2026" x-rating="0.0" group-title="juliang",顾先生的天降小萌妻 (2026)
+https://jimaoys88.com/public/playback/17f6cddb4eff4a55350b01245536c88c/smart.m3u8
